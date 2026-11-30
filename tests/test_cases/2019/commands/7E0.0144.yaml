@@ -11,6 +11,15 @@ test_cases:
     0144
     7E80441448120
 - expected_values:
+    EQ_RAT: 0.99603
+  response: '7E8 04 41 44 7F 7E '
+- expected_values:
+    EQ_RAT: 0.99701
+  response: '7E8 04 41 44 7F 9E '
+- expected_values:
+    EQ_RAT: 1.00171
+  response: '7E8 04 41 44 80 38 '
+- expected_values:
     EQ_RAT: 0.88904
   response: 7E804414471CC
 - expected_values:
