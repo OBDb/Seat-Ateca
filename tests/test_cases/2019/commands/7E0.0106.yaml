@@ -14,6 +14,12 @@ test_cases:
     01061
     7E803410681
 - expected_values:
+    SHRTFT1: -5.46875
+  response: '7E8 03 41 06 79 '
+- expected_values:
+    SHRTFT1: 0
+  response: '7E8 03 41 06 80 '
+- expected_values:
     SHRTFT1: -10.15625
   response: '7E803410673'
 - expected_values:
