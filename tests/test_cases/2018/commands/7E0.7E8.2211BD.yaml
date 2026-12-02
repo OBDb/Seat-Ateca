@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    ATECA_PQ35_OIL_LVL_CRIT: 11.584
+    ATECA_EOT_ECM: 16.5
   response: 7E8056211BD0B50
 - expected_values:
-    ATECA_PQ35_OIL_LVL_CRIT: 12.284
+    ATECA_EOT_ECM: 34
   response: 7E8056211BD0BFF
 - expected_values:
-    ATECA_PQ35_OIL_LVL_CRIT: 14.336
+    ATECA_EOT_ECM: 85.3
   response: 7E8056211BD0E00
