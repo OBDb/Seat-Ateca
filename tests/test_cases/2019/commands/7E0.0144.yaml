@@ -1,6 +1,9 @@
 command_id: 7E0.0144
 test_cases:
 - expected_values:
+    EQ_RAT: 0.99774
+  response: "0144\n7E8 04 41 44 7F B6 "
+- expected_values:
     EQ_RAT: 1.0036
   response: |-
     0144
@@ -10,6 +13,9 @@ test_cases:
   response: |-
     0144
     7E80441448120
+- expected_values:
+    EQ_RAT: 0.99567
+  response: '7E8 04 41 44 7F 72 '
 - expected_values:
     EQ_RAT: 0.99603
   response: '7E8 04 41 44 7F 7E '
