@@ -11,6 +11,9 @@ test_cases:
     0143
     7E80441430106
 - expected_values:
+    LOAD_ABS: 37.2549
+  response: '7E8 04 41 43 00 5F '
+- expected_values:
     LOAD_ABS: 44.70588
   response: '7E8 04 41 43 00 72 '
 - expected_values:
