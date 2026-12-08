@@ -15,6 +15,9 @@ test_cases:
   response: "01041\n7E9 03 41 04 8E "
 - expected_values:
     LOAD_PCT: 0
+  response: '7E8 03 41 04 00 '
+- expected_values:
+    LOAD_PCT: 0
   response: "7E8 03 41 04 00 \n7E9 03 41 04 00 "
 - expected_values:
     LOAD_PCT: 18.82353
@@ -33,6 +36,11 @@ test_cases:
   response: |-
     7E803410429
     7E903410429
+- expected_values:
+    LOAD_PCT: 30.98039
+  response: |-
+    7E80341044F
+    7E90341044F
 - expected_values:
     LOAD_PCT: 60.39216
   response: 7E80341049A
