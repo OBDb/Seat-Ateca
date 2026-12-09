@@ -7,6 +7,10 @@ test_cases:
     0134
     7E8064134FFFF80E1
 - expected_values:
+    LAMBDA11_CURRENT: 0.93555
+    O2S11_CURRENT: -0.14062
+  response: '7E8 06 41 34 77 C0 7F DC '
+- expected_values:
     LAMBDA11_CURRENT: 0.97266
     O2S11_CURRENT: -0.05859
   response: '7E8 06 41 34 7C 80 7F F1 '
