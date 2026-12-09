@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATECA_ANALYSIS_CLU_2_T_3: 187.8
   response: '7E9 07 62 10 7D AE 24 01 00 '
+- expected_values:
+    ATECA_ANALYSIS_CLU_2_T_3: 187.8
+  response: 7E90762107DAE240100
