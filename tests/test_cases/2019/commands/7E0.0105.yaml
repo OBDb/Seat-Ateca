@@ -19,6 +19,9 @@ test_cases:
     ECT: 21
   response: "7E8 03 41 05 3C \n7E9 03 41 05 3D "
 - expected_values:
+    ECT: 50
+  response: '7E8 03 41 05 5A '
+- expected_values:
     ECT: 58
   response: '7E8 03 41 05 62 '
 - expected_values:
