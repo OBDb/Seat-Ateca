@@ -1,0 +1,18 @@
+command_id: 7E0.0183
+test_cases:
+- expected_values:
+    NOX11: 23
+    NOX11_NA: 0
+    NOX11_SUP: 1
+    NOX12: 0
+    NOX12_NA: 0
+    NOX12_SUP: 0
+    NOX21: 0
+    NOX21_NA: 0
+    NOX21_SUP: 0
+    NOX22: 0
+    NOX22_NA: 0
+    NOX22_SUP: 0
+  response: |-
+    7E8100B418301001700
+    7E82100000000005555

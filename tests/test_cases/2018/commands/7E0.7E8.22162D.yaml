@@ -1,32 +1,8 @@
 command_id: 7E0.7E8.22162D
 test_cases:
 - expected_values:
+    ATECA_PQ35_FUEL_T: 33.4
+  response: 7E80562162D0BF9
+- expected_values:
     ATECA_PQ35_FUEL_T: null
   response: 7E80762162D00000000
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D00000800
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D02000800
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D02800000
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D02800800
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D80000000
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D80000800
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D82000800
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D82008800
-- expected_values:
-    ATECA_PQ35_FUEL_T: null
-  response: 7E80762162D82800000

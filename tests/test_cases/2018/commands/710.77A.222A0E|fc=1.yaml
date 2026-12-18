@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     ATECA_BAT_INT_R: 6
   response: 77A04622A0E1E
+- expected_values:
+    ATECA_BAT_INT_R: 6.6
+  response: 77A04622A0E21

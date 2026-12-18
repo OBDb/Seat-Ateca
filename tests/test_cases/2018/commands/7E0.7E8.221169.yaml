@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221169
+test_cases:
+- expected_values:
+    ATECA_PQ35_FUEL_P_HIGH: 9900
+  response: '7E8056211690063'

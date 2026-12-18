@@ -3,6 +3,11 @@ test_cases:
 - expected_values:
     ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
   response: |-
+    77D100C62181000FFE2
+    77D217FFF7FFFFFFFAA
+- expected_values:
+    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
     77D100C621810010000
     77D21FC8D000002BEAA
 - expected_values:
@@ -18,28 +23,8 @@ test_cases:
 - expected_values:
     ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
   response: |-
-    77D100C621810010096
-    77D21FCAF000001D4AA
-- expected_values:
-    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
-  response: |-
     77D100C6218100103FC
     77D21FC8000000288AA
-- expected_values:
-    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
-  response: |-
-    77D100C621810010AFA
-    77D21FCA500000318AA
-- expected_values:
-    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
-  response: |-
-    77D100C62181001FF24
-    77D21FC7000000000AA
-- expected_values:
-    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
-  response: |-
-    77D100C62181001FFB0
-    77D21FDD6000002ACAA
 - expected_values:
     ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
   response: |-

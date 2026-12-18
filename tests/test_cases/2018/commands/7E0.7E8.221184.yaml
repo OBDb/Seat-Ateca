@@ -4,6 +4,9 @@ test_cases:
     ATECA_PSN_EDGE_REL_AD_CAM_1: -0.5
   response: 7E807621184FFF890A4
 - expected_values:
+    ATECA_PSN_EDGE_REL_AD_CAM_1: -0.5
+  response: 7E807621184FFF8FAE2
+- expected_values:
     ATECA_PSN_EDGE_REL_AD_CAM_1: -0.4375
   response: 7E807621184FFF9CA3E
 - expected_values:
