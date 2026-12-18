@@ -4,5 +4,8 @@ test_cases:
     ATECA_CHG_P_REGULATOR_LO: 0
   response: 7E8056216EC0000
 - expected_values:
-    ATECA_CHG_P_REGULATOR_LO: 20
-  response: 7E8056216EC0064
+    ATECA_CHG_P_REGULATOR_LO: 38
+  response: 7E8056216EC00BE
+- expected_values:
+    ATECA_CHG_P_REGULATOR_LO: 52
+  response: 7E8056216EC0104

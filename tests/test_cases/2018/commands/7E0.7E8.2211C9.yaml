@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.2211C9
 test_cases:
 - expected_values:
+    ATECA_FUEL_PMP_ADPT: -2
+  response: 7E8056211C9FFEC
+- expected_values:
+    ATECA_FUEL_PMP_ADPT: -1.8
+  response: 7E8056211C9FFEE
+- expected_values:
     ATECA_FUEL_PMP_ADPT: -1.4
   response: 7E8056211C9FFF2
 - expected_values:

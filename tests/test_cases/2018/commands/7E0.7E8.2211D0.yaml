@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.2211D0
 test_cases:
 - expected_values:
-    ATECA_TCO_1_ST: 27
-  response: 7E8056211D0438F
+    ATECA_TCO_1_ST: -25
+  response: 7E8056211D00F46
+- expected_values:
+    ATECA_TCO_1_ST: -24
+  response: 7E8056211D010E1
+- expected_values:
+    ATECA_TCO_1_ST: -20
+  response: 7E8056211D01400
 - expected_values:
     ATECA_TCO_1_ST: 27
-  response: 7E8056211D04393
-- expected_values:
-    ATECA_TCO_1_ST: 27
-  response: 7E8056211D04395
+  response: 7E8056211D04369

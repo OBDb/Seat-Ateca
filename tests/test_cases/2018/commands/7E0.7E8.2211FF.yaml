@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_EA888B_BOOST_P_CTRL_0: 19.67
   response: 7E8076211FF07004010
+- expected_values:
+    ATECA_EA888B_BOOST_P_CTRL_0: 19.67
+  response: 7E8076211FF07044010

@@ -4,5 +4,11 @@ test_cases:
     ATECA_TCO_1_SYS: -37
   response: 7E8056211CD0333
 - expected_values:
+    ATECA_TCO_1_SYS: -20
+  response: 7E8056211CD140C
+- expected_values:
+    ATECA_TCO_1_SYS: -12
+  response: 7E8056211CD1CF8
+- expected_values:
     ATECA_TCO_1_SYS: 14
   response: 7E8056211CD3666

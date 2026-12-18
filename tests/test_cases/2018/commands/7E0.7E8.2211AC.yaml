@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     ATECA_MAF_THROUGH_THROTTLE: 0
   response: 7E8056211AC0000
+- expected_values:
+    ATECA_MAF_THROUGH_THROTTLE: 242
+  response: 7E8056211AC0974
+- expected_values:
+    ATECA_MAF_THROUGH_THROTTLE: 6527.8
+  response: 7E8056211ACFEFE
+- expected_values:
+    ATECA_MAF_THROUGH_THROTTLE: 6547.5
+  response: 7E8056211ACFFC3

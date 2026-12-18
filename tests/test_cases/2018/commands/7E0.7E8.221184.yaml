@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     ATECA_PSN_EDGE_REL_AD_CAM_1: -0.5
   response: 7E807621184FFF890A4
+- expected_values:
+    ATECA_PSN_EDGE_REL_AD_CAM_1: -0.4375
+  response: 7E807621184FFF9CA3E
+- expected_values:
+    ATECA_PSN_EDGE_REL_AD_CAM_1: -0.25
+  response: 7E807621184FFFC23D8
+- expected_values:
+    ATECA_PSN_EDGE_REL_AD_CAM_1: -0.1875
+  response: 7E807621184FFFD851F
+- expected_values:
+    ATECA_PSN_EDGE_REL_AD_CAM_1: -0.125
+  response: 7E807621184FFFE48F6
+- expected_values:
+    ATECA_PSN_EDGE_REL_AD_CAM_1: -0.125
+  response: 7E807621184FFFEACCD
+- expected_values:
+    ATECA_PSN_EDGE_REL_AD_CAM_1: -0.125
+  response: 7E807621184FFFEE51F

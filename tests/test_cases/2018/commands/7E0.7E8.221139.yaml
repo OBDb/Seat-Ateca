@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221139
 test_cases:
 - expected_values:
-    ATECA_MEAN_INJ_QUANTITY: 144.65
-  response: '7E8056211393881'
+    ATECA_MEAN_INJ_QUANTITY: 6.72
+  response: 7E80562113902A0
 - expected_values:
     ATECA_MEAN_INJ_QUANTITY: 156.16
   response: 7E8056211393D00

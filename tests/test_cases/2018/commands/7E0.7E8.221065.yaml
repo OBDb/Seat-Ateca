@@ -4,14 +4,14 @@ test_cases:
     ATECA_CYL_HEAD_T: 980.54
   response: 7E8056210651F43
 - expected_values:
-    ATECA_CYL_HEAD_T: 1005.74
-  response: 7E8056210651FCF
+    ATECA_CYL_HEAD_T: 1234.34
+  response: 7E80562106524C5
 - expected_values:
-    ATECA_CYL_HEAD_T: 1072.7
-  response: '7E8056210652143'
+    ATECA_CYL_HEAD_T: 1477.16
+  response: 7E8056210652A0A
 - expected_values:
-    ATECA_CYL_HEAD_T: 1097
-  response: 7E80562106521CA
+    ATECA_CYL_HEAD_T: 2394.8
+  response: 7E8056210653DF4
 - expected_values:
-    ATECA_CYL_HEAD_T: 1135.34
-  response: 7E805621065229F
+    ATECA_CYL_HEAD_T: 2492.54
+  response: '7E8056210654013'

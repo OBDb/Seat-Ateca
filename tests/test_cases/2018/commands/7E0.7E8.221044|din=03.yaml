@@ -1,8 +1,20 @@
 command_id: 7E0.7E8.221044|din=03
 test_cases:
 - expected_values:
+    ATECA_DPF_SFC_T: 30.7
+  response: 7E8056210440BDE
+- expected_values:
+    ATECA_DPF_SFC_T: 128.3
+  response: 7E8056210440FAE
+- expected_values:
     ATECA_DPF_SFC_T: 188.9
   response: 7E805621044120C
 - expected_values:
     ATECA_DPF_SFC_T: 194.7
   response: '7E8056210441246'
+- expected_values:
+    ATECA_DPF_SFC_T: 258.3
+  response: 7E80562104414C2
+- expected_values:
+    ATECA_DPF_SFC_T: 259.9
+  response: 7E80562104414D2

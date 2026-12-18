@@ -3,6 +3,7 @@
     { "hdr": "710", "type": "gateway" },
     { "hdr": "712", "type": "steering" },
     { "hdr": "714", "type": "cluster" },
+    { "hdr": "715", "type": "airbag" },
     { "hdr": "746", "type": "hvac" },
     { "hdr": "7E0", "type": "engine" }
   ],
@@ -708,7 +709,7 @@
   "signals": [
     {"id": "ATECA_ODO_7E0", "path": "Trips", "fmt": { "len": 32, "max": 4294967295, "nullmax": 2147483647, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E2"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10E2"}, "freq": 3600, "dbgfilter": { "to": 2016, "from": 2019 },
   "signals": [
     {"id": "ATECA_PQ35_WEAR_IDX", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "meters" }, "name": "Wear index"}
   ]},
@@ -744,7 +745,7 @@
   "signals": [
     {"id": "ATECA_VLV_TIM_DIFF_ACT_SET", "path": "Engine", "fmt": { "len": 16, "max": 511.9843, "min": -512, "div": 64, "sign": true, "unit": "degrees" }, "name": "Valve timing, the difference between the, actual and the set angle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F1"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F1"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2019 },
   "signals": [
     {"id": "ATECA_PQ35_DPF_DIFF_P_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter differential pressure offset"}
   ]},
@@ -1048,7 +1049,7 @@
   "signals": [
     {"id": "ATECA_PQ35_SRV_REGEN_STAT", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Service regeneration status"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "115E"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "115E"}, "freq": 1, "dbgfilter": { "to": 2016, "from": 2019 },
   "signals": [
     {"id": "ATECA_PQ35_TIME_LAST_REGEN", "fmt": { "len": 32, "max": 0.426, "div": 10066666667, "unit": "minutes" }, "name": "Time since last regeneration"}
   ]},
