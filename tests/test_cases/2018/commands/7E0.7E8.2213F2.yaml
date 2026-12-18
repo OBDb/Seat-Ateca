@@ -2,10 +2,13 @@ command_id: 7E0.7E8.2213F2
 test_cases:
 - expected_values:
     ATECA_IGA_CYL_KNK_0: -48
-  response: 7E8076213F2000356D3
-- expected_values:
-    ATECA_IGA_CYL_KNK_0: -48
   response: 7E8076213F2000356D5
 - expected_values:
     ATECA_IGA_CYL_KNK_0: -48
-  response: 7E8076213F2000356EA
+  response: 7E8076213F2000356FB
+- expected_values:
+    ATECA_IGA_CYL_KNK_0: -48
+  response: 7E8076213F200035702
+- expected_values:
+    ATECA_IGA_CYL_KNK_0: -48
+  response: 7E8076213F200035703

@@ -4,8 +4,8 @@ test_cases:
     ATECA_HIGH_P_EGR_ACTUATOR: 0
   response: '7E8056213340000'
 - expected_values:
-    ATECA_HIGH_P_EGR_ACTUATOR: -10.3
-  response: 7E805621334FBFA
+    ATECA_HIGH_P_EGR_ACTUATOR: 40.92
+  response: 7E8056213340FFC
 - expected_values:
-    ATECA_HIGH_P_EGR_ACTUATOR: -6.87
-  response: 7E805621334FD51
+    ATECA_HIGH_P_EGR_ACTUATOR: -4.35
+  response: 7E805621334FE4D

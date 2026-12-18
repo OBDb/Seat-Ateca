@@ -4,14 +4,14 @@ test_cases:
     ATECA_HIGH_FUEL_P_CMD: 2.4435
   response: 7E8056211D71317
 - expected_values:
+    ATECA_HIGH_FUEL_P_CMD: 2.6875
+  response: 7E8056211D714FF
+- expected_values:
     ATECA_HIGH_FUEL_P_CMD: 2.7685
   response: 7E8056211D715A1
 - expected_values:
-    ATECA_HIGH_FUEL_P_CMD: 6.2755
-  response: 7E8056211D73107
-- expected_values:
-    ATECA_HIGH_FUEL_P_CMD: 9.9825
-  response: 7E8056211D74DFD
+    ATECA_HIGH_FUEL_P_CMD: 9.987
+  response: 7E8056211D74E06
 - expected_values:
     ATECA_HIGH_FUEL_P_CMD: 10.7155
   response: 7E8056211D753B7

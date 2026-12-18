@@ -4,11 +4,11 @@ test_cases:
     ATECA_CYL_HEAD_T: 761.84
   response: 7E8056210651A84
 - expected_values:
-    ATECA_CYL_HEAD_T: 877.22
-  response: 7E8056210651D05
-- expected_values:
     ATECA_CYL_HEAD_T: 1105.82
   response: 7E80562106521FB
+- expected_values:
+    ATECA_CYL_HEAD_T: 1383.74
+  response: '7E8056210652803'
 - expected_values:
     ATECA_CYL_HEAD_T: 2492.54
   response: '7E8056210654013'
