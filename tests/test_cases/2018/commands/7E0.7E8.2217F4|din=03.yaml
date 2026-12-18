@@ -4,5 +4,11 @@ test_cases:
     ATECA_LOW_P_EGR_CLOSING: 100
   response: 7E8056217F40000
 - expected_values:
-    ATECA_LOW_P_EGR_CLOSING: 99.97559
-  response: 7E8056217F40002
+    ATECA_LOW_P_EGR_CLOSING: 76.84326
+  response: 7E8056217F40769
+- expected_values:
+    ATECA_LOW_P_EGR_CLOSING: 56.38428
+  response: 7E8056217F40DF5
+- expected_values:
+    ATECA_LOW_P_EGR_CLOSING: 46.02051
+  response: 7E8056217F41146
