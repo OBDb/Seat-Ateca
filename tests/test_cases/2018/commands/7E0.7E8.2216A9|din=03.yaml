@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2216A9|din=03
+test_cases:
+- expected_values:
+    ATECA_PQ35_ODO_2: 169943
+  response: 7E8076216A9000297D7

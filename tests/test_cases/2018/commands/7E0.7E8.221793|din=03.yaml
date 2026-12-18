@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221793|din=03
+test_cases:
+- expected_values:
+    ATECA_OIL_ASH_LIM: 80
+  response: 7E8056217931F40

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211A9|din=03
+test_cases:
+- expected_values:
+    ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 713.4
+  response: 7E8056211A90DEF

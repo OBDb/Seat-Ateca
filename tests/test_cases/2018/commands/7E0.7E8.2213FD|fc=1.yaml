@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2213FD|fc=1
+test_cases:
+- expected_values:
+    ATECA_KNOCK_SENS_V_CYL_5: 0
+  response: 7E8076213FD00000000

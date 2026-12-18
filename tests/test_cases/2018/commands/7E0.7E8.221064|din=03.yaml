@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221064|din=03
+test_cases:
+- expected_values:
+    ATECA_ECT_ENG_OUTLET_CALC: 64.6
+  response: 7E8056210640D31
+- expected_values:
+    ATECA_ECT_ENG_OUTLET_CALC: 67.1
+  response: 7E8056210640D4A

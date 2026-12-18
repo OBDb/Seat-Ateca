@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211CD
+test_cases:
+- expected_values:
+    ATECA_TCO_1_SYS: -37
+  response: 7E8056211CD0333
+- expected_values:
+    ATECA_TCO_1_SYS: 14
+  response: 7E8056211CD3666
