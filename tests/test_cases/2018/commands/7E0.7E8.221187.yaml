@@ -4,8 +4,8 @@ test_cases:
     ATECA_ACCELERATION: 0
   response: '7E8056211870000'
 - expected_values:
-    ATECA_ACCELERATION: -0.242
-  response: 7E805621187FF0E
+    ATECA_ACCELERATION: -0.253
+  response: 7E805621187FF03
 - expected_values:
     ATECA_ACCELERATION: -0.004
   response: 7E805621187FFFC

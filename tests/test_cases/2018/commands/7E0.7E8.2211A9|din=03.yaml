@@ -1,17 +1,14 @@
 command_id: 7E0.7E8.2211A9|din=03
 test_cases:
 - expected_values:
-    ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 684.2
-  response: 7E8056211A90D5D
+    ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 703.6
+  response: 7E8056211A90DBE
 - expected_values:
     ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 715.2
   response: 7E8056211A90DF8
 - expected_values:
-    ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 718.2
-  response: 7E8056211A90E07
+    ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 1076
+  response: 7E8056211A91504
 - expected_values:
-    ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 1690.8
-  response: 7E8056211A92106
-- expected_values:
-    ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 2121
-  response: 7E8056211A9296D
+    ATECA_HIGH_P_EGR_ACTUATOR_ACT_V: 3137.8
+  response: 7E8056211A93D49

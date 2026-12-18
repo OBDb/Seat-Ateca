@@ -4,6 +4,9 @@ test_cases:
     ATECA_BRAKE_P_7E0: 0.06
   response: 7E80562195D0006
 - expected_values:
+    ATECA_BRAKE_P_7E0: 2.88
+  response: 7E80562195D0120
+- expected_values:
     ATECA_BRAKE_P_7E0: -0.06
   response: 7E80562195DFFFA
 - expected_values:

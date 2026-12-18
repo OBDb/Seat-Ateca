@@ -4,8 +4,8 @@ test_cases:
     ATECA_ACCEL_PEDAL_SENS_1_V: 0
   response: 7E80562102A0000
 - expected_values:
-    ATECA_ACCEL_PEDAL_SENS_1_V: 510
-  response: 7E80562102A09F6
+    ATECA_ACCEL_PEDAL_SENS_1_V: 819
+  response: 7E80562102A0FFF
 - expected_values:
     ATECA_ACCEL_PEDAL_SENS_1_V: 1271.2
   response: 7E80562102A18D4

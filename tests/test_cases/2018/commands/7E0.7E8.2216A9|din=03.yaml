@@ -7,5 +7,5 @@ test_cases:
     ATECA_PQ35_ODO_2: 169944
   response: 7E8076216A9000297D8
 - expected_values:
-    ATECA_PQ35_ODO_2: 169961
-  response: 7E8076216A9000297E9
+    ATECA_PQ35_ODO_2: 169971
+  response: 7E8076216A9000297F3
