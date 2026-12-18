@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211BC
+test_cases:
+- expected_values:
+    ATECA_PQ35_OIL_LVL: 59.668
+  response: 7E8056211BC3A45

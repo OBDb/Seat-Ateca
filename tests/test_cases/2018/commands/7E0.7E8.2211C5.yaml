@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211C5
+test_cases:
+- expected_values:
+    ATECA_OIL_MIN: 260.748
+  response: 7E8056211C5FEA3

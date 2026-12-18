@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221057
+test_cases:
+- expected_values:
+    ATECA_PQ35_CHG_P: 4.845
+  response: 7E80562105712ED

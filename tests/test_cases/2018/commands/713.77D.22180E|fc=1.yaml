@@ -14,6 +14,10 @@ test_cases:
   response: 77D0762180E8001000A
 - expected_values:
     ATECA_BDD_ACTIVE: 0
+    ATECA_BDD_ODO: 169462
+  response: 77D0762180E800295F6
+- expected_values:
+    ATECA_BDD_ACTIVE: 0
     ATECA_BDD_ODO: 66041
   response: 77D0762180EB00101F9
 - expected_values:

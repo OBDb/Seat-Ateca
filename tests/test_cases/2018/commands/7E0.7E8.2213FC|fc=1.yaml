@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     ATECA_KNOCK_SENS_V_CYL_2: 0
   response: 7E8076213FC00004220
+- expected_values:
+    ATECA_KNOCK_SENS_V_CYL_2: 0
+  response: 7E8076213FC00004221
+- expected_values:
+    ATECA_KNOCK_SENS_V_CYL_2: 0
+  response: 7E8076213FC00004222
+- expected_values:
+    ATECA_KNOCK_SENS_V_CYL_2: 0
+  response: 7E8076213FC00004223

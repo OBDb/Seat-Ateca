@@ -4,11 +4,11 @@ test_cases:
     ATECA_HIGH_P_TURBOCHARGER: 5
   response: 7E80562118101F4
 - expected_values:
+    ATECA_HIGH_P_TURBOCHARGER: 30.86
+  response: 7E8056211810C0E
+- expected_values:
     ATECA_HIGH_P_TURBOCHARGER: 51.17
   response: 7E80562118113FD
 - expected_values:
-    ATECA_HIGH_P_TURBOCHARGER: 57.37
-  response: '7E8056211811669'
-- expected_values:
-    ATECA_HIGH_P_TURBOCHARGER: 91.3
-  response: 7E80562118123AA
+    ATECA_HIGH_P_TURBOCHARGER: 90.95
+  response: '7E8056211812387'

@@ -4,11 +4,8 @@ test_cases:
     ATECA_OPEN_CAM_SHFT_ANG: -81.9
   response: 7E8056210EAFCCD
 - expected_values:
-    ATECA_OPEN_CAM_SHFT_ANG: -51.6
-  response: 7E8056210EAFDFC
+    ATECA_OPEN_CAM_SHFT_ANG: -51.3
+  response: 7E8056210EAFDFF
 - expected_values:
-    ATECA_OPEN_CAM_SHFT_ANG: -50.1
-  response: 7E8056210EAFE0B
-- expected_values:
-    ATECA_OPEN_CAM_SHFT_ANG: -45.4
-  response: 7E8056210EAFE3A
+    ATECA_OPEN_CAM_SHFT_ANG: -51
+  response: 7E8056210EAFE02
