@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2216EC
+test_cases:
+- expected_values:
+    ATECA_CHG_P_REGULATOR_LO: 0
+  response: 7E8056216EC0000
+- expected_values:
+    ATECA_CHG_P_REGULATOR_LO: 20
+  response: 7E8056216EC0064

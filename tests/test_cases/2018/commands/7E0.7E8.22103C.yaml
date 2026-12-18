@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22103C
+test_cases:
+- expected_values:
+    ATECA_MQB_INT_MAN_P: 973
+  response: 7E80562103C03CD
+- expected_values:
+    ATECA_MQB_INT_MAN_P: 1001
+  response: 7E80562103C03E9
