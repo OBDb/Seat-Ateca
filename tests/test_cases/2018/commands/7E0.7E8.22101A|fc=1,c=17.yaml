@@ -7,8 +7,8 @@ test_cases:
     ATECA_A_C_COMPRESSOR_TORQUE: 3.1
   response: 7E80562101A001F
 - expected_values:
-    ATECA_A_C_COMPRESSOR_TORQUE: -52.8
-  response: 7E80562101AFDF0
+    ATECA_A_C_COMPRESSOR_TORQUE: 49.6
+  response: 7E80562101A01F0
 - expected_values:
     ATECA_A_C_COMPRESSOR_TORQUE: -17.6
   response: 7E80562101AFF50

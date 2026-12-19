@@ -4,11 +4,11 @@ test_cases:
     ATECA_MQB_INT_MAN_P: 969
   response: 7E80562103C03C9
 - expected_values:
-    ATECA_MQB_INT_MAN_P: 1020
-  response: 7E80562103C03FC
-- expected_values:
     ATECA_MQB_INT_MAN_P: 1024
   response: 7E80562103C0400
+- expected_values:
+    ATECA_MQB_INT_MAN_P: 1279
+  response: 7E80562103C04FF
 - expected_values:
     ATECA_MQB_INT_MAN_P: 2125
   response: 7E80562103C084D
