@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221064|din=03
 test_cases:
 - expected_values:
-    ATECA_ECT_ENG_OUTLET_CALC: 27.3
-  response: 7E8056210640BBC
+    ATECA_ECT_ENG_OUTLET_CALC: 17.6
+  response: 7E8056210640B5B
 - expected_values:
     ATECA_ECT_ENG_OUTLET_CALC: 34.3
   response: 7E8056210640C02
@@ -10,8 +10,8 @@ test_cases:
     ATECA_ECT_ENG_OUTLET_CALC: 42.4
   response: 7E8056210640C53
 - expected_values:
-    ATECA_ECT_ENG_OUTLET_CALC: 59.2
-  response: 7E8056210640CFB
+    ATECA_ECT_ENG_OUTLET_CALC: 59.4
+  response: 7E8056210640CFD
 - expected_values:
     ATECA_ECT_ENG_OUTLET_CALC: 63.7
   response: 7E8056210640D28

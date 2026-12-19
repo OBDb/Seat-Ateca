@@ -7,8 +7,8 @@ test_cases:
     ATECA_MAF_CMD: 486.2
   response: 7E8056211AD12FE
 - expected_values:
-    ATECA_MAF_CMD: 819.5
-  response: 7E8056211AD2003
+    ATECA_MAF_CMD: 973
+  response: 7E8056211AD2602
 - expected_values:
     ATECA_MAF_CMD: 1278
   response: 7E8056211AD31EC

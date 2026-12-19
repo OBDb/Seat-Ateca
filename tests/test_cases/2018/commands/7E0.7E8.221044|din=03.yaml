@@ -10,5 +10,8 @@ test_cases:
     ATECA_DPF_SFC_T: 194.7
   response: '7E8056210441246'
 - expected_values:
+    ATECA_DPF_SFC_T: 210.3
+  response: 7E80562104412E2
+- expected_values:
     ATECA_DPF_SFC_T: 295.5
   response: '7E8056210441636'
