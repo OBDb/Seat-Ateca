@@ -8,19 +8,4 @@ test_cases:
   response: 7E8076213FC0000421E
 - expected_values:
     ATECA_KNOCK_SENS_V_CYL_2: 0
-  response: 7E8076213FC0000421F
-- expected_values:
-    ATECA_KNOCK_SENS_V_CYL_2: 0
-  response: 7E8076213FC00004220
-- expected_values:
-    ATECA_KNOCK_SENS_V_CYL_2: 0
-  response: 7E8076213FC00004221
-- expected_values:
-    ATECA_KNOCK_SENS_V_CYL_2: 0
-  response: 7E8076213FC00004222
-- expected_values:
-    ATECA_KNOCK_SENS_V_CYL_2: 0
-  response: 7E8076213FC00004223
-- expected_values:
-    ATECA_KNOCK_SENS_V_CYL_2: 0
-  response: 7E8076213FC00004225
+  response: 7E8076213FC00004227

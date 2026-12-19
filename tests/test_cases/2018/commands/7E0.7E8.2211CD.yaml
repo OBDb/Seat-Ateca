@@ -5,7 +5,7 @@ test_cases:
   response: 7E8056211CD0333
 - expected_values:
     ATECA_TCO_1_SYS: -11
-  response: 7E8056211CD1DFA
+  response: 7E8056211CD1DFC
 - expected_values:
     ATECA_TCO_1_SYS: -10
   response: 7E8056211CD1E00

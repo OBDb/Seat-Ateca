@@ -10,5 +10,5 @@ test_cases:
     ATECA_MAF_CMD: 973
   response: 7E8056211AD2602
 - expected_values:
-    ATECA_MAF_CMD: 1278
-  response: 7E8056211AD31EC
+    ATECA_MAF_CMD: 1377.8
+  response: 7E8056211AD35D2
