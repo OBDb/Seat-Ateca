@@ -4,8 +4,17 @@ test_cases:
     ATECA_LOW_FUEL_P_ACT: 248.7
   response: 7E8056211C809B7
 - expected_values:
+    ATECA_LOW_FUEL_P_ACT: 341
+  response: 7E8056211C80D52
+- expected_values:
     ATECA_LOW_FUEL_P_ACT: 614.4
   response: 7E8056211C81800
+- expected_values:
+    ATECA_LOW_FUEL_P_ACT: 644.7
+  response: 7E8056211C8192F
+- expected_values:
+    ATECA_LOW_FUEL_P_ACT: 644.9
+  response: 7E8056211C81931
 - expected_values:
     ATECA_LOW_FUEL_P_ACT: 656.8
   response: 7E8056211C819A8
