@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     ATECA_PQ35_COOL_FAN_1_DUTY: 28
   response: 7E8056211160AF0
+- expected_values:
+    ATECA_PQ35_COOL_FAN_1_DUTY: 31.14
+  response: 7E8056211160C2A

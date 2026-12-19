@@ -7,6 +7,9 @@ test_cases:
     ATECA_FUEL_PMP_ADPT: -1.8
   response: 7E8056211C9FFEE
 - expected_values:
+    ATECA_FUEL_PMP_ADPT: -1.7
+  response: 7E8056211C9FFEF
+- expected_values:
     ATECA_FUEL_PMP_ADPT: -1.6
   response: 7E8056211C9FFF0
 - expected_values:

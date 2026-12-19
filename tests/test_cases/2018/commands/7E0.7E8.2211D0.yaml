@@ -7,8 +7,8 @@ test_cases:
     ATECA_TCO_1_ST: -20
   response: 7E8056211D01400
 - expected_values:
-    ATECA_TCO_1_ST: -13
-  response: 7E8056211D01BEB
+    ATECA_TCO_1_ST: -20
+  response: 7E8056211D014F4
 - expected_values:
     ATECA_TCO_1_ST: 27
   response: 7E8056211D04369

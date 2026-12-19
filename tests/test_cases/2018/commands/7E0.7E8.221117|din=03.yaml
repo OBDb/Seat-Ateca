@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_CLT_FAN_1_ACTIVATION_1117: 28
   response: 7E8056211170AF0
+- expected_values:
+    ATECA_CLT_FAN_1_ACTIVATION_1117: 31.17
+  response: 7E8056211170C2D
