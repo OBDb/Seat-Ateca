@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ATECA_PQ35_ODO_2: 169984
   response: 7E8076216A900029800
+- expected_values:
+    ATECA_PQ35_ODO_2: 169988
+  response: 7E8076216A900029804
