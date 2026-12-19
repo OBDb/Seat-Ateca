@@ -7,5 +7,5 @@ test_cases:
     ATECA_MIN_OIL_LEVEL: 262.06
   response: 7E805621231FFEB
 - expected_values:
-    ATECA_MIN_OIL_LEVEL: 262.112
-  response: 7E805621231FFF8
+    ATECA_MIN_OIL_LEVEL: 262.12
+  response: 7E805621231FFFA
