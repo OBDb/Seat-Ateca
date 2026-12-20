@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221065
 test_cases:
 - expected_values:
-    ATECA_CYL_HEAD_T: 727.82
-  response: 7E80562106519C7
+    ATECA_CYL_HEAD_T: 680.48
+  response: 7E80562106518C0
 - expected_values:
     ATECA_CYL_HEAD_T: 1060.64
   response: '7E8056210652100'
