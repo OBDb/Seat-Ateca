@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211C8
 test_cases:
 - expected_values:
-    ATECA_LOW_FUEL_P_ACT: 233.2
-  response: 7E8056211C8091C
+    ATECA_LOW_FUEL_P_ACT: 102.9
+  response: 7E8056211C80405
 - expected_values:
     ATECA_LOW_FUEL_P_ACT: 614.4
   response: 7E8056211C81800
