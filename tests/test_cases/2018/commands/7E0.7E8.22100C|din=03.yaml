@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.22100C|din=03
 test_cases:
 - expected_values:
-    ATECA_PQ35_FUEL_LVL_2: 15
-  response: 7E80562100C05DC
+    ATECA_PQ35_FUEL_LVL_2: 0
+  response: 7E80562100C0000
 - expected_values:
-    ATECA_PQ35_FUEL_LVL_2: 18
-  response: 7E80562100C0708
+    ATECA_PQ35_FUEL_LVL_2: 14
+  response: 7E80562100C0578
 - expected_values:
     ATECA_PQ35_FUEL_LVL_2: 23
   response: 7E80562100C08FC

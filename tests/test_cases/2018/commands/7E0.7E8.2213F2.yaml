@@ -5,10 +5,10 @@ test_cases:
   response: 7E8076213F2000356D5
 - expected_values:
     ATECA_IGA_CYL_KNK_0: -48
-  response: 7E8076213F2000356FB
+  response: 7E8076213F2000357FE
 - expected_values:
     ATECA_IGA_CYL_KNK_0: -48
-  response: 7E8076213F200035702
+  response: 7E8076213F200035801
 - expected_values:
     ATECA_IGA_CYL_KNK_0: -48
-  response: 7E8076213F200035703
+  response: 7E8076213F200035803
