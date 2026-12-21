@@ -4,8 +4,8 @@ test_cases:
     ATECA_PQ35_FUEL_LVL_2: 0
   response: 7E80562100C0000
 - expected_values:
-    ATECA_PQ35_FUEL_LVL_2: 14
-  response: 7E80562100C0578
+    ATECA_PQ35_FUEL_LVL_2: 13
+  response: 7E80562100C0514
 - expected_values:
     ATECA_PQ35_FUEL_LVL_2: 23
   response: 7E80562100C08FC
