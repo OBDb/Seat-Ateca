@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_LATERAL_ACCEL: 19.93
   response: 7E80562164407C9
+- expected_values:
+    ATECA_LATERAL_ACCEL: 19.95
+  response: 7E80562164407CB
