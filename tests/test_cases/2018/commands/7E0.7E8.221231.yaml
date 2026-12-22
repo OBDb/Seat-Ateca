@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221231
 test_cases:
 - expected_values:
-    ATECA_MIN_OIL_LEVEL: 0.008
-  response: '7E8056212310002'
+    ATECA_MIN_OIL_LEVEL: 0.004
+  response: '7E8056212310001'
 - expected_values:
     ATECA_MIN_OIL_LEVEL: 262.06
   response: 7E805621231FFEB

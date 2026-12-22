@@ -1,8 +1,8 @@
 command_id: 710.77A.222A07|fc=1
 test_cases:
 - expected_values:
-    ATECA_BAT_V_2A07: 11.699
-  response: 77A05622A071E13
+    ATECA_BAT_V_2A07: 10.122
+  response: 77A05622A0717EA
 - expected_values:
     ATECA_BAT_V_2A07: 12.448
   response: 77A05622A072100
