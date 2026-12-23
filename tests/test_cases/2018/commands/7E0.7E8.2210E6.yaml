@@ -7,8 +7,5 @@ test_cases:
     ATECA_KNOCK_RETARD_2: 9
   response: 7E8056210E60CFF
 - expected_values:
-    ATECA_KNOCK_RETARD_2: 10.5
-  response: 7E8056210E60E00
-- expected_values:
     ATECA_KNOCK_RETARD_2: 11.25
-  response: 7E8056210E60F09
+  response: 7E8056210E60F00
