@@ -8,4 +8,4 @@ test_cases:
   response: 7E8076213FC0000421E
 - expected_values:
     ATECA_KNOCK_SENS_V_CYL_2: 0
-  response: 7E8076213FC0000426C
+  response: 7E8076213FC0000426F
