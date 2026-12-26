@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22174A
+test_cases:
+- expected_values:
+    ATECA_EXH_CAM_ADPT_BIAS: -0.39551
+  response: 7E80562174AFFEE
+- expected_values:
+    ATECA_EXH_CAM_ADPT_BIAS: -0.37354
+  response: 7E80562174AFFEF
+- expected_values:
+    ATECA_EXH_CAM_ADPT_BIAS: -0.32959
+  response: 7E80562174AFFF1
+- expected_values:
+    ATECA_EXH_CAM_ADPT_BIAS: -0.30762
+  response: 7E80562174AFFF2
+- expected_values:
+    ATECA_EXH_CAM_ADPT_BIAS: -0.28565
+  response: 7E80562174AFFF3

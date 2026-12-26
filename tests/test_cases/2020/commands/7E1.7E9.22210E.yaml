@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22210E
+test_cases:
+- expected_values:
+    ATECA_DRIVING_POS: 0
+  response: 7E90462210E00

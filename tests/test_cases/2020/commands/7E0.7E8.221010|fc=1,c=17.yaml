@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221010|fc=1,c=17
+test_cases:
+- expected_values:
+    ATECA_ENGINE_TORQUE: 0
+  response: '7E8056210100000'
+- expected_values:
+    ATECA_ENGINE_TORQUE: 20.5
+  response: 7E80562101000CD
+- expected_values:
+    ATECA_ENGINE_TORQUE: 21.3
+  response: 7E80562101000D5
+- expected_values:
+    ATECA_ENGINE_TORQUE: 22.5
+  response: 7E80562101000E1
+- expected_values:
+    ATECA_ENGINE_TORQUE: 22.9
+  response: 7E80562101000E5

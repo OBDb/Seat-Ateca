@@ -1,0 +1,20 @@
+command_id: 746.7B0.222613|fc=1
+test_cases:
+- expected_values:
+    ATECA_CABIN_T: 27.5
+  response: 7B0056226130113
+- expected_values:
+    ATECA_CABIN_T: 27.6
+  response: 7B0056226130114
+- expected_values:
+    ATECA_CABIN_T: 27.7
+  response: 7B0056226130115
+- expected_values:
+    ATECA_CABIN_T: 27.9
+  response: 7B0056226130117
+- expected_values:
+    ATECA_CABIN_T: 28.2
+  response: 7B005622613011A
+- expected_values:
+    ATECA_CABIN_T: 28.5
+  response: 7B005622613011D

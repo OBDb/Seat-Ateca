@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22113F
+test_cases:
+- expected_values:
+    ATECA_FUEL_CONS: 0.65
+  response: 7E80562113F0041
+- expected_values:
+    ATECA_FUEL_CONS: 0.66
+  response: 7E80562113F0042
+- expected_values:
+    ATECA_FUEL_CONS: 0.67
+  response: 7E80562113F0043
+- expected_values:
+    ATECA_FUEL_CONS: 0.68
+  response: 7E80562113F0044
+- expected_values:
+    ATECA_FUEL_CONS: 0.7
+  response: 7E80562113F0046
+- expected_values:
+    ATECA_FUEL_CONS: 0.97
+  response: 7E80562113F0061

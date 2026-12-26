@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211F0
+test_cases:
+- expected_values:
+    ATECA_BOOST_P_ACT: 99.48438
+  response: 7E8056211F031BE
+- expected_values:
+    ATECA_BOOST_P_ACT: 99.77344
+  response: 7E8056211F031E3

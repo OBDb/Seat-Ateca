@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    ATECA_OPEN_CAM_SHFT_ANG: -19
+  response: 7E8056210EAFF42
+- expected_values:
+    ATECA_OPEN_CAM_SHFT_ANG: -11.6
+  response: 7E8056210EAFF8C
+- expected_values:
+    ATECA_OPEN_CAM_SHFT_ANG: -11.4
+  response: 7E8056210EAFF8E
+- expected_values:
+    ATECA_OPEN_CAM_SHFT_ANG: -11.3
+  response: 7E8056210EAFF8F
+- expected_values:
+    ATECA_OPEN_CAM_SHFT_ANG: -10.9
+  response: 7E8056210EAFF93
+- expected_values:
+    ATECA_OPEN_CAM_SHFT_ANG: -9
+  response: 7E8056210EAFFA6

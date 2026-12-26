@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221290|fc=1,c=17
+test_cases:
+- expected_values:
+    ATECA_OXYGEN_SNS_1_BANK_1_CERAMIC_T: -273.15
+  response: '7E8056212900000'
+- expected_values:
+    ATECA_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 719.64132
+  response: 7E805621290A578
+- expected_values:
+    ATECA_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 719.82882
+  response: 7E805621290A580
+- expected_values:
+    ATECA_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 719.89913
+  response: 7E805621290A583
+- expected_values:
+    ATECA_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 720.36787
+  response: 7E805621290A597
+- expected_values:
+    ATECA_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 721.32878
+  response: 7E805621290A5C0

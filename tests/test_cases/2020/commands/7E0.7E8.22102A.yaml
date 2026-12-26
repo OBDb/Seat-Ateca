@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22102A
+test_cases:
+- expected_values:
+    ATECA_ACCEL_PEDAL_SENS_1_V: 722.8
+  response: 7E80562102A0E1E
+- expected_values:
+    ATECA_ACCEL_PEDAL_SENS_1_V: 724
+  response: 7E80562102A0E24

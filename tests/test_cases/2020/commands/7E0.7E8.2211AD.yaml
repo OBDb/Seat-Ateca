@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211AD
+test_cases:
+- expected_values:
+    ATECA_MAF_CMD: 7.6
+  response: 7E8056211AD004C
+- expected_values:
+    ATECA_MAF_CMD: 7.8
+  response: 7E8056211AD004E
+- expected_values:
+    ATECA_MAF_CMD: 7.9
+  response: 7E8056211AD004F
+- expected_values:
+    ATECA_MAF_CMD: 8
+  response: 7E8056211AD0050
+- expected_values:
+    ATECA_MAF_CMD: 11.1
+  response: 7E8056211AD006F

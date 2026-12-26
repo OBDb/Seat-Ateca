@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211F1
+test_cases:
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 2218
+  response: 7E8056211F11154
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 2235
+  response: 7E8056211F11176
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 2239
+  response: 7E8056211F1117E
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 2243
+  response: 7E8056211F11186
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 2253
+  response: 7E8056211F1119A
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 3095
+  response: 7E8056211F1182E

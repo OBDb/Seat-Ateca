@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221151
+test_cases:
+- expected_values:
+    ATECA_MISFIRES__CYL__4: 839
+  response: '7E8056211510347'

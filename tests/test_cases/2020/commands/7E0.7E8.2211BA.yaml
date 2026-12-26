@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2211BA
+test_cases:
+- expected_values:
+    ATECA_OIL_LVL: 7.008
+  response: 7E8056211BA4470
+- expected_values:
+    ATECA_OIL_LVL: 7.0144
+  response: 7E8056211BA4480
+- expected_values:
+    ATECA_OIL_LVL: 7.032
+  response: 7E8056211BA44AC
+- expected_values:
+    ATECA_OIL_LVL: 7.0332
+  response: 7E8056211BA44AF
+- expected_values:
+    ATECA_OIL_LVL: 7.0572
+  response: 7E8056211BA44EB
+- expected_values:
+    ATECA_OIL_LVL: 7.0744
+  response: 7E8056211BA4516
+- expected_values:
+    ATECA_OIL_LVL: 7.1492
+  response: 7E8056211BA45D1

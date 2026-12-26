@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211DD
+test_cases:
+- expected_values:
+    ATECA_INT_MANIFOLD_P_CMD: 330.39062
+  response: 7E8056211DD1085
+- expected_values:
+    ATECA_INT_MANIFOLD_P_CMD: 332.10938
+  response: 7E8056211DD109B
+- expected_values:
+    ATECA_INT_MANIFOLD_P_CMD: 332.96875
+  response: 7E8056211DD10A6
+- expected_values:
+    ATECA_INT_MANIFOLD_P_CMD: 335.23438
+  response: 7E8056211DD10C3
+- expected_values:
+    ATECA_INT_MANIFOLD_P_CMD: 452.10938
+  response: 7E8056211DD169B

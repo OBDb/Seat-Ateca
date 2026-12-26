@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    ATECA_RUNTM: 875
+  response: 7E80562F41F036B
+- expected_values:
+    ATECA_RUNTM: 926
+  response: 7E80562F41F039E
+- expected_values:
+    ATECA_RUNTM: 1046
+  response: 7E80562F41F0416
+- expected_values:
+    ATECA_RUNTM: 1068
+  response: 7E80562F41F042C
+- expected_values:
+    ATECA_RUNTM: 1348
+  response: 7E80562F41F0544
