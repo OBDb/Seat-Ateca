@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.223841
+test_cases:
+- expected_values:
+    ATECA_MQB_TCM_ODO: 104283
+  response: 7E907623841000FE98E
+- expected_values:
+    ATECA_MQB_TCM_ODO: 104286
+  response: 7E907623841000FE9AC

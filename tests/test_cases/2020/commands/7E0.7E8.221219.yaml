@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221219
+test_cases:
+- expected_values:
+    ATECA_BOOST_REGULATION_CMD: 100
+  response: 7E805621219117F
+- expected_values:
+    ATECA_BOOST_REGULATION_CMD: 100
+  response: 7E805621219118F
+- expected_values:
+    ATECA_BOOST_REGULATION_CMD: 100
+  response: '7E8056212191192'
+- expected_values:
+    ATECA_BOOST_REGULATION_CMD: 100
+  response: '7E8056212191193'
+- expected_values:
+    ATECA_BOOST_REGULATION_CMD: 100
+  response: '7E8056212191194'

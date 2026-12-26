@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215CF|fc=1,c=17
+test_cases:
+- expected_values:
+    ATECA_LONGTITUDINAL_ACCELERATION_RAW_VALUE: -1.157
+  response: 7E8056215CFFB7B
+- expected_values:
+    ATECA_LONGTITUDINAL_ACCELERATION_RAW_VALUE: -0.157
+  response: 7E8056215CFFF63

@@ -1,0 +1,22 @@
+command_id: 713.77D.221810|fc=1
+test_cases:
+- expected_values:
+    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C621810010000
+    77D21FD57000002ACAA
+- expected_values:
+    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C621810010000
+    77D21FD5A0000029AAA
+- expected_values:
+    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C621810010000
+    77D21FD5F0000029AAA
+- expected_values:
+    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C621810010000
+    77D21FD600000029AAA

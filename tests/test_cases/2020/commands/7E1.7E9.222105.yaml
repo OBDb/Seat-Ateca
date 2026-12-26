@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222105
+test_cases:
+- expected_values:
+    ATECA_TQ_TRANSMITTING: 0
+  response: '7E9056221050000'
+- expected_values:
+    ATECA_TQ_TRANSMITTING: 8.8
+  response: '7E9056221050058'

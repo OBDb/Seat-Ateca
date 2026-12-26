@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221216
+test_cases:
+- expected_values:
+    ATECA_REL_LOAD: 19.10385
+  response: 7E805621216032F
+- expected_values:
+    ATECA_REL_LOAD: 19.43202
+  response: 7E805621216033D
+- expected_values:
+    ATECA_REL_LOAD: 19.57266
+  response: '7E8056212160343'
+- expected_values:
+    ATECA_REL_LOAD: 19.5961
+  response: '7E8056212160344'
+- expected_values:
+    ATECA_REL_LOAD: 19.61954
+  response: '7E8056212160345'
+- expected_values:
+    ATECA_REL_LOAD: 29.88639
+  response: 7E80562121604FB

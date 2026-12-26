@@ -1,0 +1,14 @@
+command_id: 712.77C.221812|fc=1
+test_cases:
+- expected_values:
+    ATECA_MQB_SWA: -46.44
+  response: 77C06621812FE8C01
+- expected_values:
+    ATECA_MQB_SWA: -21.065
+  response: 77C06621812FF5701
+- expected_values:
+    ATECA_MQB_SWA: -6.565
+  response: 77C06621812FFCB01
+- expected_values:
+    ATECA_MQB_SWA: -3.94
+  response: 77C06621812FFE001

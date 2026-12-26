@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221715
+test_cases:
+- expected_values:
+    ATECA_EARLY_IGN_CNT_TOT_1: 12
+  response: 7E805621715000C

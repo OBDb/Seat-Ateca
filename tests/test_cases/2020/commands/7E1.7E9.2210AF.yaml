@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.2210AF
+test_cases:
+- expected_values:
+    ATECA_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_GR: 296.96
+  response: 7E9076210AF0074E7ED
+- expected_values:
+    ATECA_PQ35_GEAR_ACTUATOR_ADAPT_SYNCHRO_POS_GR: 296.96
+  response: 7E9076210AF0074E8A7

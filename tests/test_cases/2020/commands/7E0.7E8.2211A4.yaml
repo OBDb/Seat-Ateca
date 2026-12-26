@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211A4
+test_cases:
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 39.82837
+  response: 7E8056211A465F6
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 40.31818
+  response: 7E8056211A46737
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 40.76831
+  response: 7E8056211A4685E
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 41.7937
+  response: 7E8056211A46AFE
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 41.83032
+  response: 7E8056211A46B16
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 42.10955
+  response: 7E8056211A46BCD
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 42.23162
+  response: 7E8056211A46C1D
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 44.85002
+  response: 7E8056211A472D1

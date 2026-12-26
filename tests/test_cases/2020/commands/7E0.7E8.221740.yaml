@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221740
+test_cases:
+- expected_values:
+    ATECA_INT_CAM_ADPT_SENS: 0.68116
+  response: 7E805621740001F

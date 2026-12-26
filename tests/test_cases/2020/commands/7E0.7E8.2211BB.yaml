@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2211BB
+test_cases:
+- expected_values:
+    ATECA_OIL_CRIT: 4.556
+  response: 7E8056211BB2C7E
+- expected_values:
+    ATECA_OIL_CRIT: 4.5692
+  response: 7E8056211BB2C9F
+- expected_values:
+    ATECA_OIL_CRIT: 4.5836
+  response: 7E8056211BB2CC3
+- expected_values:
+    ATECA_OIL_CRIT: 4.5952
+  response: 7E8056211BB2CE0
+- expected_values:
+    ATECA_OIL_CRIT: 4.6076
+  response: 7E8056211BB2CFF
+- expected_values:
+    ATECA_OIL_CRIT: 4.616
+  response: 7E8056211BB2D14
+- expected_values:
+    ATECA_OIL_CRIT: 4.6424
+  response: 7E8056211BB2D56

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22136E
+test_cases:
+- expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.496
+  response: 7E80562136E0A02
+- expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.792
+  response: 7E80562136E0A27
+- expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.856
+  response: 7E80562136E0A2F
+- expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.88
+  response: 7E80562136E0A32
+- expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.928
+  response: 7E80562136E0A38

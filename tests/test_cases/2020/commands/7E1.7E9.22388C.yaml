@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22388C
+test_cases:
+- expected_values:
+    ATECA_MQB_TCM_IGNITION_CYCLES: 58389
+  response: 7E90562388C15E4
+- expected_values:
+    ATECA_MQB_TCM_IGNITION_CYCLES: 59157
+  response: 7E90562388C15E7

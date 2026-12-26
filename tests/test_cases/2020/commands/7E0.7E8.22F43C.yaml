@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    ATECA_EXH_GAS_T: 369.1
+  response: 7E80562F43C0FFB
+- expected_values:
+    ATECA_EXH_GAS_T: 369.2
+  response: 7E80562F43C0FFC
+- expected_values:
+    ATECA_EXH_GAS_T: 369.6
+  response: 7E80562F43C1000
+- expected_values:
+    ATECA_EXH_GAS_T: 369.7
+  response: 7E80562F43C1001
+- expected_values:
+    ATECA_EXH_GAS_T: 371
+  response: 7E80562F43C100E

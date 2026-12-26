@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211FF
+test_cases:
+- expected_values:
+    ATECA_EA888B_BOOST_P_CTRL_0: 16.86
+  response: 7E8046211FF06

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211E0
+test_cases:
+- expected_values:
+    ATECA_CMD_CRANK_TQ: 4.2
+  response: 7E8056211E0002A
+- expected_values:
+    ATECA_CMD_CRANK_TQ: 8.1
+  response: 7E8056211E00051
+- expected_values:
+    ATECA_CMD_CRANK_TQ: 9.3
+  response: 7E8056211E0005D
+- expected_values:
+    ATECA_CMD_CRANK_TQ: 9.6
+  response: 7E8056211E00060
+- expected_values:
+    ATECA_CMD_CRANK_TQ: 10.5
+  response: 7E8056211E00069
+- expected_values:
+    ATECA_CMD_CRANK_TQ: 24.7
+  response: 7E8056211E000F7

@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.227050|fc=1,c=17
+test_cases:
+- expected_values:
+    ATECA_SELECTED_GEAR: 13
+  response: 7E9046270500F
+- expected_values:
+    ATECA_SELECTED_GEAR: 109
+  response: 7E9046270506F
+- expected_values:
+    ATECA_SELECTED_GEAR: 113
+  response: '7E90462705073'
+- expected_values:
+    ATECA_SELECTED_GEAR: 123
+  response: 7E9046270507D
+- expected_values:
+    ATECA_SELECTED_GEAR: 130
+  response: '7E90462705084'
+- expected_values:
+    ATECA_SELECTED_GEAR: 153
+  response: 7E9046270509B
