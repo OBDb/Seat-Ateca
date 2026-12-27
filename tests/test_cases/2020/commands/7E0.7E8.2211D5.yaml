@@ -1,29 +1,11 @@
 command_id: 7E0.7E8.2211D5
 test_cases:
 - expected_values:
-    ATECA_HIGH_FUEL_P: 0.024
-  response: 7E8056211D50030
+    ATECA_HIGH_FUEL_P: 0
+  response: 7E8056211D50000
 - expected_values:
-    ATECA_HIGH_FUEL_P: 0.042
-  response: 7E8056211D50054
+    ATECA_HIGH_FUEL_P: 1.79
+  response: 7E8056211D50DFC
 - expected_values:
-    ATECA_HIGH_FUEL_P: 0.088
-  response: 7E8056211D500B0
-- expected_values:
-    ATECA_HIGH_FUEL_P: -1.906
-  response: 7E8056211D5F11C
-- expected_values:
-    ATECA_HIGH_FUEL_P: -0.058
-  response: 7E8056211D5FF8C
-- expected_values:
-    ATECA_HIGH_FUEL_P: -0.056
-  response: 7E8056211D5FF90
-- expected_values:
-    ATECA_HIGH_FUEL_P: -0.05
-  response: 7E8056211D5FF9C
-- expected_values:
-    ATECA_HIGH_FUEL_P: -0.016
-  response: 7E8056211D5FFE0
-- expected_values:
-    ATECA_HIGH_FUEL_P: -0.014
-  response: 7E8056211D5FFE4
+    ATECA_HIGH_FUEL_P: -0.11
+  response: 7E8056211D5FF24

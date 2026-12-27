@@ -4,29 +4,5 @@ test_cases:
     ATECA_CLIMATE_T_AFTER_EVAP: 10
   response: 7B0046226121E
 - expected_values:
-    ATECA_CLIMATE_T_AFTER_EVAP: 11.33333
-  response: 7B00462261222
-- expected_values:
-    ATECA_CLIMATE_T_AFTER_EVAP: 18.66667
-  response: 7B00462261238
-- expected_values:
-    ATECA_CLIMATE_T_AFTER_EVAP: 22.33333
-  response: 7B00462261243
-- expected_values:
-    ATECA_CLIMATE_T_AFTER_EVAP: 25.66667
-  response: 7B0046226124D
-- expected_values:
-    ATECA_CLIMATE_T_AFTER_EVAP: 26.33333
-  response: 7B0046226124F
-- expected_values:
-    ATECA_CLIMATE_T_AFTER_EVAP: 27.66667
-  response: 7B00462261253
-- expected_values:
-    ATECA_CLIMATE_T_AFTER_EVAP: 28
-  response: 7B00462261254
-- expected_values:
-    ATECA_CLIMATE_T_AFTER_EVAP: 28.33333
-  response: 7B00462261255
-- expected_values:
     ATECA_CLIMATE_T_AFTER_EVAP: 31.33333
   response: 7B0046226125E

@@ -4,6 +4,9 @@ test_cases:
     ATECA_MQB_RECIRC_FLAP_ACT: 0
   response: 7B00662261E002400
 - expected_values:
+    ATECA_MQB_RECIRC_FLAP_ACT: 0
+  response: 7B00662261E002700
+- expected_values:
     ATECA_MQB_RECIRC_FLAP_ACT: 31.5
   response: 7B00662261E005D3F
 - expected_values:

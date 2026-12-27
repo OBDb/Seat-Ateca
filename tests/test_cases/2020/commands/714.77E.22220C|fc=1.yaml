@@ -4,23 +4,5 @@ test_cases:
     ATECA_OUTSIDE_T: 15.5
   response: 77E0462220C83
 - expected_values:
-    ATECA_OUTSIDE_T: 16
-  response: 77E0462220C84
-- expected_values:
-    ATECA_OUTSIDE_T: 21.5
-  response: 77E0462220C8F
-- expected_values:
-    ATECA_OUTSIDE_T: 23
-  response: 77E0462220C92
-- expected_values:
-    ATECA_OUTSIDE_T: 24
-  response: 77E0462220C94
-- expected_values:
-    ATECA_OUTSIDE_T: 24.5
-  response: 77E0462220C95
-- expected_values:
-    ATECA_OUTSIDE_T: 25
-  response: 77E0462220C96
-- expected_values:
     ATECA_OUTSIDE_T: 27
   response: 77E0462220C9A

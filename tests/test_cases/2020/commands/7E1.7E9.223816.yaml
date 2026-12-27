@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     ATECA_MQB_TCM_I_GEAR_DQ200: 2
   response: '7E90462381604'
+- expected_values:
+    ATECA_MQB_TCM_I_GEAR_DQ200: 4
+  response: '7E90462381606'
+- expected_values:
+    ATECA_MQB_TCM_I_GEAR_DQ200: 6
+  response: '7E90462381608'
+- expected_values:
+    ATECA_MQB_TCM_I_GEAR_DQ200: 7
+  response: '7E90462381609'

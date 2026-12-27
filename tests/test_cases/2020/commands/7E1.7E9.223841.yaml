@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     ATECA_MQB_TCM_ODO: 104402
   response: 7E907623841000FEE34
+- expected_values:
+    ATECA_MQB_TCM_ODO: 104416
+  response: 7E907623841000FEEC0
+- expected_values:
+    ATECA_MQB_TCM_ODO: 104437
+  response: 7E907623841000FEF92
+- expected_values:
+    ATECA_MQB_TCM_ODO: 104444
+  response: 7E907623841000FEFD8

@@ -4,6 +4,15 @@ test_cases:
     ATECA_ACCELERATION_29BIT: 0
   response: 7E8056212B00000
 - expected_values:
+    ATECA_ACCELERATION_29BIT: 0.103
+  response: 7E8056212B00067
+- expected_values:
+    ATECA_ACCELERATION_29BIT: 0.535
+  response: 7E8056212B00217
+- expected_values:
+    ATECA_ACCELERATION_29BIT: 0.815
+  response: 7E8056212B0032F
+- expected_values:
     ATECA_ACCELERATION_29BIT: -1.034
   response: 7E8056212B0FBF6
 - expected_values:

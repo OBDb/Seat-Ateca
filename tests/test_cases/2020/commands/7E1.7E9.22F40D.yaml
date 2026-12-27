@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     ATECA_VSS_7E1: 22
   response: 7E90462F40D16
+- expected_values:
+    ATECA_VSS_7E1: 24
+  response: 7E90462F40D18
+- expected_values:
+    ATECA_VSS_7E1: 88
+  response: 7E90462F40D58
+- expected_values:
+    ATECA_VSS_7E1: 122
+  response: 7E90462F40D7A

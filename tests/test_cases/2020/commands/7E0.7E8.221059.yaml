@@ -4,5 +4,8 @@ test_cases:
     ATECA_ACCEL_PEDAL_TQ_LIM: 0
   response: '7E8056210590000'
 - expected_values:
-    ATECA_ACCEL_PEDAL_TQ_LIM: 23.3
-  response: 7E80562105900E9
+    ATECA_ACCEL_PEDAL_TQ_LIM: 127.6
+  response: 7E80562105904FC
+- expected_values:
+    ATECA_ACCEL_PEDAL_TQ_LIM: 257.8
+  response: 7E8056210590A12

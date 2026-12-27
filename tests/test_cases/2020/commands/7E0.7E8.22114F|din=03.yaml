@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_MIS_1: 884
   response: 7E80562114F0374
+- expected_values:
+    ATECA_MIS_1: 886
+  response: 7E80562114F0376

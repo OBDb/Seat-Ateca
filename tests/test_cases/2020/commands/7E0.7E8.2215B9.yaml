@@ -4,8 +4,5 @@ test_cases:
     ATECA_OIL_LEVEL_AVG: 24.724
   response: 7E8056215B91825
 - expected_values:
-    ATECA_OIL_LEVEL_AVG: 24.908
-  response: 7E8056215B91853
-- expected_values:
     ATECA_OIL_LEVEL_AVG: 131.068
   response: 7E8056215B97FFF

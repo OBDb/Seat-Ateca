@@ -4,8 +4,14 @@ test_cases:
     ATECA_PQ35_GEN_LOAD: 0
   response: 7E80562105C0000
 - expected_values:
+    ATECA_PQ35_GEN_LOAD: 0.15
+  response: 7E80562105C000F
+- expected_values:
     ATECA_PQ35_GEN_LOAD: 0.39
   response: 7E80562105C0027
+- expected_values:
+    ATECA_PQ35_GEN_LOAD: 1.38
+  response: 7E80562105C008A
 - expected_values:
     ATECA_PQ35_GEN_LOAD: 2.19
   response: 7E80562105C00DB

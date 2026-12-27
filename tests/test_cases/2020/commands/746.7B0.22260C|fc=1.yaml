@@ -1,26 +1,8 @@
 command_id: 746.7B0.22260C|fc=1
 test_cases:
 - expected_values:
-    ATECA_CLIMATE_FR_L_DEFL_T: 24.66667
-  response: 7B00462260C4A
-- expected_values:
-    ATECA_CLIMATE_FR_L_DEFL_T: 25
-  response: 7B00462260C4B
-- expected_values:
-    ATECA_CLIMATE_FR_L_DEFL_T: 25.33333
-  response: 7B00462260C4C
-- expected_values:
-    ATECA_CLIMATE_FR_L_DEFL_T: 25.66667
-  response: 7B00462260C4D
-- expected_values:
-    ATECA_CLIMATE_FR_L_DEFL_T: 29
-  response: 7B00462260C57
-- expected_values:
-    ATECA_CLIMATE_FR_L_DEFL_T: 29.33333
-  response: 7B00462260C58
-- expected_values:
-    ATECA_CLIMATE_FR_L_DEFL_T: 33.33333
-  response: 7B00462260C64
+    ATECA_CLIMATE_FR_L_DEFL_T: 19.66667
+  response: 7B00462260C3B
 - expected_values:
     ATECA_CLIMATE_FR_L_DEFL_T: 34.33333
   response: 7B00462260C67

@@ -7,14 +7,11 @@ test_cases:
     ATECA_FUEL_TANK_FILL_LEVEL: 9
   response: 7E8056224FC005A
 - expected_values:
-    ATECA_FUEL_TANK_FILL_LEVEL: 9.5
-  response: 7E8056224FC005F
-- expected_values:
-    ATECA_FUEL_TANK_FILL_LEVEL: 9.6
-  response: 7E8056224FC0060
-- expected_values:
     ATECA_FUEL_TANK_FILL_LEVEL: 9.7
   response: 7E8056224FC0061
+- expected_values:
+    ATECA_FUEL_TANK_FILL_LEVEL: 39.8
+  response: 7E8056224FC018E
 - expected_values:
     ATECA_FUEL_TANK_FILL_LEVEL: 46
   response: 7E8056224FC01CC

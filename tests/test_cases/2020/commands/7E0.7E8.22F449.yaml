@@ -4,5 +4,5 @@ test_cases:
     ATECA_ACCEL_PEDAL_POS_1: 14.5098
   response: 7E80462F44925
 - expected_values:
-    ATECA_ACCEL_PEDAL_POS_1: 27.05882
-  response: 7E80462F44945
+    ATECA_ACCEL_PEDAL_POS_1: 67.84314
+  response: 7E80462F449AD

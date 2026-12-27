@@ -1,29 +1,17 @@
 command_id: 7E0.7E8.22430E
 test_cases:
 - expected_values:
-    ATECA_NUM_INJECTIONS: 20607
-  response: 7E80562430E507F
+    ATECA_NUM_INJECTIONS: 1914
+  response: 7E80562430E077A
 - expected_values:
-    ATECA_NUM_INJECTIONS: 22741
-  response: 7E80562430E58D5
+    ATECA_NUM_INJECTIONS: 3433
+  response: 7E80562430E0D69
 - expected_values:
-    ATECA_NUM_INJECTIONS: 22949
-  response: 7E80562430E59A5
+    ATECA_NUM_INJECTIONS: 41473
+  response: 7E80562430EA201
 - expected_values:
-    ATECA_NUM_INJECTIONS: 24376
-  response: 7E80562430E5F38
+    ATECA_NUM_INJECTIONS: 51197
+  response: 7E80562430EC7FD
 - expected_values:
-    ATECA_NUM_INJECTIONS: 24997
-  response: 7E80562430E61A5
-- expected_values:
-    ATECA_NUM_INJECTIONS: 26083
-  response: 7E80562430E65E3
-- expected_values:
-    ATECA_NUM_INJECTIONS: 27223
-  response: 7E80562430E6A57
-- expected_values:
-    ATECA_NUM_INJECTIONS: 27933
-  response: 7E80562430E6D1D
-- expected_values:
-    ATECA_NUM_INJECTIONS: 34928
-  response: 7E80562430E8870
+    ATECA_NUM_INJECTIONS: 64679
+  response: 7E80562430EFCA7

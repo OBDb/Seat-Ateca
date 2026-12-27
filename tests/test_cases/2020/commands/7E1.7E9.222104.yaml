@@ -1,26 +1,8 @@
 command_id: 7E1.7E9.222104
 test_cases:
 - expected_values:
-    ATECA_ATF_T: 104
-  response: '7E90462210468'
+    ATECA_ATF_T: 69
+  response: '7E90462210445'
 - expected_values:
-    ATECA_ATF_T: 108
-  response: 7E9046221046C
-- expected_values:
-    ATECA_ATF_T: 118
-  response: '7E90462210476'
-- expected_values:
-    ATECA_ATF_T: 123
-  response: 7E9046221047B
-- expected_values:
-    ATECA_ATF_T: -127
-  response: '7E90462210481'
-- expected_values:
-    ATECA_ATF_T: -122
-  response: '7E90462210486'
-- expected_values:
-    ATECA_ATF_T: -120
-  response: '7E90462210488'
-- expected_values:
-    ATECA_ATF_T: -118
-  response: 7E9046221048A
+    ATECA_ATF_T: -117
+  response: 7E9046221048B

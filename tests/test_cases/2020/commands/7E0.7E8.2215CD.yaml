@@ -1,29 +1,14 @@
 command_id: 7E0.7E8.2215CD
 test_cases:
 - expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 28.4
-  response: 7E8056215CD0BC7
+    ATECA_ECT_RADIATOR_OUTLET_V_1: 18
+  response: 7E8056215CD0B5F
 - expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 28.9
-  response: 7E8056215CD0BCC
+    ATECA_ECT_RADIATOR_OUTLET_V_1: 33.9
+  response: 7E8056215CD0BFE
 - expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 29.1
-  response: 7E8056215CD0BCE
+    ATECA_ECT_RADIATOR_OUTLET_V_1: 34.3
+  response: 7E8056215CD0C02
 - expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 29.3
-  response: 7E8056215CD0BD0
-- expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 29.4
-  response: 7E8056215CD0BD1
-- expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 30.7
-  response: 7E8056215CD0BDE
-- expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 81.7
-  response: 7E8056215CD0DDC
-- expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 82.5
-  response: 7E8056215CD0DE4
-- expected_values:
-    ATECA_ECT_RADIATOR_OUTLET_V_1: 93.6
-  response: 7E8056215CD0E53
+    ATECA_ECT_RADIATOR_OUTLET_V_1: 88.1
+  response: 7E8056215CD0E1C

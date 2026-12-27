@@ -1,23 +1,17 @@
 command_id: 7E0.7E8.2211D1
 test_cases:
 - expected_values:
-    ATECA_BRAKE_BOOSTER_RAW_P: 8239
-  response: 7E8056211D1202F
+    ATECA_BRAKE_BOOSTER_RAW_P: 6232
+  response: 7E8056211D11858
 - expected_values:
-    ATECA_BRAKE_BOOSTER_RAW_P: 8240
-  response: 7E8056211D12030
+    ATECA_BRAKE_BOOSTER_RAW_P: 6564
+  response: 7E8056211D119A4
 - expected_values:
-    ATECA_BRAKE_BOOSTER_RAW_P: 8341
-  response: 7E8056211D12095
-- expected_values:
-    ATECA_BRAKE_BOOSTER_RAW_P: 8444
-  response: 7E8056211D120FC
-- expected_values:
-    ATECA_BRAKE_BOOSTER_RAW_P: 10153
-  response: 7E8056211D127A9
+    ATECA_BRAKE_BOOSTER_RAW_P: 7681
+  response: 7E8056211D11E01
 - expected_values:
     ATECA_BRAKE_BOOSTER_RAW_P: 11774
   response: 7E8056211D12DFE
 - expected_values:
-    ATECA_BRAKE_BOOSTER_RAW_P: 12094
-  response: 7E8056211D12F3E
+    ATECA_BRAKE_BOOSTER_RAW_P: 13348
+  response: 7E8056211D13424

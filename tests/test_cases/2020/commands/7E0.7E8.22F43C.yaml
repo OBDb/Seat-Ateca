@@ -10,17 +10,5 @@ test_cases:
     ATECA_EXH_GAS_T: 369.6
   response: 7E80562F43C1000
 - expected_values:
-    ATECA_EXH_GAS_T: 369.7
-  response: 7E80562F43C1001
-- expected_values:
-    ATECA_EXH_GAS_T: 371
-  response: 7E80562F43C100E
-- expected_values:
-    ATECA_EXH_GAS_T: 538
-  response: 7E80562F43C1694
-- expected_values:
-    ATECA_EXH_GAS_T: 567
-  response: 7E80562F43C17B6
-- expected_values:
-    ATECA_EXH_GAS_T: 602.4
-  response: 7E80562F43C1918
+    ATECA_EXH_GAS_T: 856.5
+  response: 7E80562F43C2305

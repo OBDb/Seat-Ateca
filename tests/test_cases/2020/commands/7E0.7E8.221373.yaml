@@ -1,29 +1,17 @@
 command_id: 7E0.7E8.221373
 test_cases:
 - expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.592
-  response: 7E8056213730A0E
+    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 1.824
+  response: 7E80562137300E4
 - expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.704
-  response: 7E8056213730A1C
+    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 8.944
+  response: 7E805621373045E
 - expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.744
-  response: 7E8056213730A21
+    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.48
+  response: 7E8056213730A00
 - expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.768
-  response: 7E8056213730A24
+    ATECA_CAM_ADJ_INT_BANK_1_SPEC: -20.488
+  response: 7E805621373F5FF
 - expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.792
-  response: 7E8056213730A27
-- expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.816
-  response: 7E8056213730A2A
-- expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.84
-  response: 7E8056213730A2D
-- expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.88
-  response: 7E8056213730A32
-- expected_values:
-    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.904
-  response: 7E8056213730A35
+    ATECA_CAM_ADJ_INT_BANK_1_SPEC: -2.112
+  response: 7E805621373FEF8

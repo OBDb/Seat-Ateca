@@ -13,5 +13,14 @@ test_cases:
     ATECA_CLIMATE_A_C_COMP_SPD: 1000
   response: 7B0046226030A
 - expected_values:
+    ATECA_CLIMATE_A_C_COMP_SPD: 1200
+  response: 7B0046226030C
+- expected_values:
     ATECA_CLIMATE_A_C_COMP_SPD: 1500
   response: 7B0046226030F
+- expected_values:
+    ATECA_CLIMATE_A_C_COMP_SPD: 2000
+  response: 7B00462260314
+- expected_values:
+    ATECA_CLIMATE_A_C_COMP_SPD: 3600
+  response: 7B00462260324

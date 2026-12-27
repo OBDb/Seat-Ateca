@@ -4,8 +4,8 @@ test_cases:
     ATECA_VLV_TIM_DIFF_ACT_SET: 0
   response: 7E8056210EC0000
 - expected_values:
-    ATECA_VLV_TIM_DIFF_ACT_SET: -0.34375
-  response: 7E8056210ECFFEA
+    ATECA_VLV_TIM_DIFF_ACT_SET: -3.32812
+  response: 7E8056210ECFF2B
 - expected_values:
     ATECA_VLV_TIM_DIFF_ACT_SET: -0.04688
   response: 7E8056210ECFFFD

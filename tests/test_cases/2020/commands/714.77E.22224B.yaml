@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_OIL_WEAR: 64
   response: 77E0562224B0040
+- expected_values:
+    ATECA_OIL_WEAR: 65
+  response: 77E0562224B0041

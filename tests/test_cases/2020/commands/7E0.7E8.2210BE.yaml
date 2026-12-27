@@ -1,26 +1,11 @@
 command_id: 7E0.7E8.2210BE
 test_cases:
 - expected_values:
-    ATECA_REQ_TQ_AMOUNT: 15.8
-  response: 7E8056210BE009E
+    ATECA_REQ_TQ_AMOUNT: 14.1
+  response: 7E8056210BE008D
 - expected_values:
-    ATECA_REQ_TQ_AMOUNT: 23.5
-  response: 7E8056210BE00EB
+    ATECA_REQ_TQ_AMOUNT: 25.4
+  response: 7E8056210BE00FE
 - expected_values:
-    ATECA_REQ_TQ_AMOUNT: 27.1
-  response: 7E8056210BE010F
-- expected_values:
-    ATECA_REQ_TQ_AMOUNT: 27.2
-  response: 7E8056210BE0110
-- expected_values:
-    ATECA_REQ_TQ_AMOUNT: 27.3
-  response: 7E8056210BE0111
-- expected_values:
-    ATECA_REQ_TQ_AMOUNT: 27.4
-  response: 7E8056210BE0112
-- expected_values:
-    ATECA_REQ_TQ_AMOUNT: 30.8
-  response: 7E8056210BE0134
-- expected_values:
-    ATECA_REQ_TQ_AMOUNT: 32.2
-  response: 7E8056210BE0142
+    ATECA_REQ_TQ_AMOUNT: 25.9
+  response: 7E8056210BE0103

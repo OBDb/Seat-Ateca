@@ -1,29 +1,11 @@
 command_id: 7E0.7E8.221341
 test_cases:
 - expected_values:
-    ATECA_PQ35_CAMS_END: 20.2
-  response: '7E8056213410065'
+    ATECA_PQ35_CAMS_END: 0
+  response: '7E8056213410000'
 - expected_values:
-    ATECA_PQ35_CAMS_END: 26.6
-  response: '7E8056213410085'
+    ATECA_PQ35_CAMS_END: -564.6
+  response: 7E805621341F4F9
 - expected_values:
-    ATECA_PQ35_CAMS_END: 27.8
-  response: 7E805621341008B
-- expected_values:
-    ATECA_PQ35_CAMS_END: 31
-  response: 7E805621341009B
-- expected_values:
-    ATECA_PQ35_CAMS_END: 35.2
-  response: 7E80562134100B0
-- expected_values:
-    ATECA_PQ35_CAMS_END: 46
-  response: 7E80562134100E6
-- expected_values:
-    ATECA_PQ35_CAMS_END: -30
-  response: 7E805621341FF6A
-- expected_values:
-    ATECA_PQ35_CAMS_END: -10.6
-  response: 7E805621341FFCB
-- expected_values:
-    ATECA_PQ35_CAMS_END: -4.2
-  response: 7E805621341FFEB
+    ATECA_PQ35_CAMS_END: -19.2
+  response: 7E805621341FFA0

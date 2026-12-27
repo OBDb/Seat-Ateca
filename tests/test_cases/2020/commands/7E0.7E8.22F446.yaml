@@ -7,5 +7,11 @@ test_cases:
     ATECA_AAT_7E0_7E0: 16
   response: 7E80462F44638
 - expected_values:
+    ATECA_AAT_7E0_7E0: 17
+  response: 7E80462F44639
+- expected_values:
+    ATECA_AAT_7E0_7E0: 18
+  response: 7E80462F4463A
+- expected_values:
     ATECA_AAT_7E0_7E0: 24
   response: 7E80462F44640

@@ -12,5 +12,5 @@ test_cases:
     ATECA_VSS: 0
   response: 7E80462F40D00
 - expected_values:
-    ATECA_VSS: 52
-  response: 7E80462F40D34
+    ATECA_VSS: 146
+  response: 7E80462F40D92
