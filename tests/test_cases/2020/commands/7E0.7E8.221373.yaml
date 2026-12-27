@@ -10,11 +10,20 @@ test_cases:
     ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.744
   response: 7E8056213730A21
 - expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.768
+  response: 7E8056213730A24
+- expected_values:
     ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.792
   response: 7E8056213730A27
+- expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.816
+  response: 7E8056213730A2A
 - expected_values:
     ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.84
   response: 7E8056213730A2D
 - expected_values:
     ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.88
   response: 7E8056213730A32
+- expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_SPEC: 20.904
+  response: 7E8056213730A35

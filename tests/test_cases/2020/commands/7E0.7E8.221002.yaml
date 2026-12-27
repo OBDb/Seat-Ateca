@@ -11,3 +11,12 @@ test_cases:
 - expected_values:
     ATECA_AC_COMP_T: 0
   response: '7E8056210020000'
+- expected_values:
+    ATECA_AC_COMP_T: 3.7
+  response: '7E8056210020025'
+- expected_values:
+    ATECA_AC_COMP_T: 4.1
+  response: '7E8056210020029'
+- expected_values:
+    ATECA_AC_COMP_T: 4.4
+  response: 7E805621002002C

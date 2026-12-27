@@ -7,6 +7,9 @@ test_cases:
     ATECA_EXH_CAM_ADPT_BIAS: -0.37354
   response: 7E80562174AFFEF
 - expected_values:
+    ATECA_EXH_CAM_ADPT_BIAS: -0.35157
+  response: 7E80562174AFFF0
+- expected_values:
     ATECA_EXH_CAM_ADPT_BIAS: -0.32959
   response: 7E80562174AFFF1
 - expected_values:
@@ -15,3 +18,6 @@ test_cases:
 - expected_values:
     ATECA_EXH_CAM_ADPT_BIAS: -0.28565
   response: 7E80562174AFFF3
+- expected_values:
+    ATECA_EXH_CAM_ADPT_BIAS: -0.17578
+  response: 7E80562174AFFF8

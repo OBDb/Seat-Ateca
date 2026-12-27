@@ -1,6 +1,18 @@
 command_id: 7E0.7E8.221633
 test_cases:
 - expected_values:
+    ATECA_LONGITUDINAL_ACCEL: 0.062
+  response: 7E805621633003E
+- expected_values:
+    ATECA_LONGITUDINAL_ACCEL: 0.087
+  response: '7E8056216330057'
+- expected_values:
+    ATECA_LONGITUDINAL_ACCEL: -0.753
+  response: 7E805621633FD0F
+- expected_values:
+    ATECA_LONGITUDINAL_ACCEL: -0.639
+  response: 7E805621633FD81
+- expected_values:
     ATECA_LONGITUDINAL_ACCEL: -0.17
   response: 7E805621633FF56
 - expected_values:

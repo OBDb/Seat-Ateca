@@ -13,5 +13,11 @@ test_cases:
     ATECA_STEER_WHL_TQ_SENS_2: 0.40281
   response: 77C06621806004E00
 - expected_values:
+    ATECA_STEER_WHL_TQ_SENS_2: -0.84098
+  response: 77C06621806FF3300
+- expected_values:
     ATECA_STEER_WHL_TQ_SENS_2: -0.04548
   response: 77C06621806FFE800
+- expected_values:
+    ATECA_STEER_WHL_TQ_SENS_2: 0.02484
+  response: 77C06621806FFF800

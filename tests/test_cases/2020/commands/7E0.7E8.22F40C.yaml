@@ -15,8 +15,8 @@ test_cases:
     ATECA_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
-    ATECA_RPM: 889.5
-  response: 7E80562F40C0DE6
+    ATECA_RPM: 1727.5
+  response: 7E80562F40C1AFE
 - expected_values:
     ATECA_RPM: 2335
   response: 7E80562F40C247C

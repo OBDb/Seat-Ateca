@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     ATECA_AIR_FILLING: 30.21158
   response: 7E80562121C0509
+- expected_values:
+    ATECA_AIR_FILLING: 31.6413
+  response: 7E80562121C0546
+- expected_values:
+    ATECA_AIR_FILLING: 37.33673
+  response: 7E80562121C0639
+- expected_values:
+    ATECA_AIR_FILLING: 37.43049
+  response: 7E80562121C063D

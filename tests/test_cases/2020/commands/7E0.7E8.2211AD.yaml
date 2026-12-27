@@ -15,3 +15,12 @@ test_cases:
 - expected_values:
     ATECA_MAF_CMD: 11.1
   response: 7E8056211AD006F
+- expected_values:
+    ATECA_MAF_CMD: 12.8
+  response: 7E8056211AD0080
+- expected_values:
+    ATECA_MAF_CMD: 13.2
+  response: 7E8056211AD0084
+- expected_values:
+    ATECA_MAF_CMD: 16
+  response: 7E8056211AD00A0

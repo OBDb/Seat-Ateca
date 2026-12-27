@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATECA_TORQUE_CONVERTER_TORQUE_LOSS: 0
   response: '7E90462705300'
+- expected_values:
+    ATECA_TORQUE_CONVERTER_TORQUE_LOSS: 4
+  response: '7E90462705304'

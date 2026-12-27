@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     ATECA_REL_LOAD: 29.88639
   response: 7E80562121604FB
+- expected_values:
+    ATECA_REL_LOAD: 31.71474
+  response: '7E8056212160549'
+- expected_values:
+    ATECA_REL_LOAD: 36.1684
+  response: '7E8056212160607'
+- expected_values:
+    ATECA_REL_LOAD: 36.94193
+  response: '7E8056212160628'

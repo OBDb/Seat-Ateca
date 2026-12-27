@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATECA_VSS_HR: 0
   response: '7E9056221060000'
+- expected_values:
+    ATECA_VSS_HR: 10.9
+  response: '7E9056221060442'

@@ -16,5 +16,14 @@ test_cases:
     ATECA_CMD_CRANK_TQ: 10.5
   response: 7E8056211E00069
 - expected_values:
+    ATECA_CMD_CRANK_TQ: 20.5
+  response: 7E8056211E000CD
+- expected_values:
     ATECA_CMD_CRANK_TQ: 24.7
   response: 7E8056211E000F7
+- expected_values:
+    ATECA_CMD_CRANK_TQ: 29.5
+  response: 7E8056211E00127
+- expected_values:
+    ATECA_CMD_CRANK_TQ: 36.6
+  response: 7E8056211E0016E

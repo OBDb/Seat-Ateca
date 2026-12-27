@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.22128A
 test_cases:
 - expected_values:
+    ATECA_FUEL_T: 56.25
+  response: 7E80462128A8B
+- expected_values:
+    ATECA_FUEL_T: 59.25
+  response: 7E80462128A8F
+- expected_values:
+    ATECA_FUEL_T: 60
+  response: 7E80462128A90
+- expected_values:
     ATECA_FUEL_T: 60.75
   response: 7E80462128A91
 - expected_values:

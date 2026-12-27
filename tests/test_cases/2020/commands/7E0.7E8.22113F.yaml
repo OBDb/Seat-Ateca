@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     ATECA_FUEL_CONS: 0.97
   response: 7E80562113F0061
+- expected_values:
+    ATECA_FUEL_CONS: 1.26
+  response: 7E80562113F007E
+- expected_values:
+    ATECA_FUEL_CONS: 1.39
+  response: 7E80562113F008B
+- expected_values:
+    ATECA_FUEL_CONS: 2.69
+  response: 7E80562113F010D

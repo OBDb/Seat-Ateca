@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22127D
 test_cases:
 - expected_values:
+    ATECA_VARIABLE_VLV_TIM_INT_1_ON: 12.49999
+  response: 7E80562127D1000
+- expected_values:
     ATECA_VARIABLE_VLV_TIM_INT_1_ON: 58.72797
   response: 7E80562127D4B2C
 - expected_values:
@@ -10,6 +13,9 @@ test_cases:
     ATECA_VARIABLE_VLV_TIM_INT_1_ON: 60.70246
   response: 7E80562127D4DB3
 - expected_values:
+    ATECA_VARIABLE_VLV_TIM_INT_1_ON: 60.84894
+  response: 7E80562127D4DE3
+- expected_values:
     ATECA_VARIABLE_VLV_TIM_INT_1_ON: 61.05341
   response: 7E80562127D4E26
 - expected_values:
@@ -18,3 +24,6 @@ test_cases:
 - expected_values:
     ATECA_VARIABLE_VLV_TIM_INT_1_ON: 62.99127
   response: 7E80562127D50A1
+- expected_values:
+    ATECA_VARIABLE_VLV_TIM_INT_1_ON: 65.76532
+  response: 7E80562127D542E

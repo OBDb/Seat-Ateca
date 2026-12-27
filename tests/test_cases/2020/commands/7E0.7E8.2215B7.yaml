@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     ATECA_ENG_OIL_SUMP_T: 155.6
   response: 7E8056215B70D5C
+- expected_values:
+    ATECA_ENG_OIL_SUMP_T: 202.94
+  response: 7E8056215B70E63
+- expected_values:
+    ATECA_ENG_OIL_SUMP_T: 206.18
+  response: 7E8056215B70E75
+- expected_values:
+    ATECA_ENG_OIL_SUMP_T: 207.26
+  response: 7E8056215B70E7B
