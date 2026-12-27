@@ -4,5 +4,8 @@ test_cases:
     ATECA_MQB_TCM_BRAKE_P: -184.21
   response: 7E9056238030BB8
 - expected_values:
+    ATECA_MQB_TCM_BRAKE_P: -301.96
+  response: 7E9056238030C8A
+- expected_values:
     ATECA_MQB_TCM_BRAKE_P: -204.61
   response: 7E90562380313B0

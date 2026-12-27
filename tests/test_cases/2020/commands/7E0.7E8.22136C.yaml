@@ -1,29 +1,14 @@
 command_id: 7E0.7E8.22136C
 test_cases:
 - expected_values:
-    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -26.032
-  response: 7E80562136CF34A
-- expected_values:
     ATECA_CAM_ADJ_EXH_BANK_1_ACT: -25.736
   response: 7E80562136CF36F
 - expected_values:
-    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -25.696
-  response: 7E80562136CF374
+    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -16.424
+  response: 7E80562136CF7FB
 - expected_values:
-    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -25.648
-  response: 7E80562136CF37A
+    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -16.36
+  response: 7E80562136CF803
 - expected_values:
-    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -25.6
-  response: 7E80562136CF380
-- expected_values:
-    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -25.584
-  response: 7E80562136CF382
-- expected_values:
-    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -25.56
-  response: 7E80562136CF385
-- expected_values:
-    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -25.512
-  response: 7E80562136CF38B
-- expected_values:
-    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -25.36
-  response: 7E80562136CF39E
+    ATECA_CAM_ADJ_EXH_BANK_1_ACT: -5.44
+  response: 7E80562136CFD58

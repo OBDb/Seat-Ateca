@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ATECA_MQB_TCM_IGNITION_CYCLES: 60181
   response: 7E90562388C15EB
+- expected_values:
+    ATECA_MQB_TCM_IGNITION_CYCLES: 60437
+  response: 7E90562388C15EC

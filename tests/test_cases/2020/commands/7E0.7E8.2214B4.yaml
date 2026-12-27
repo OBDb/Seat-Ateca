@@ -4,5 +4,11 @@ test_cases:
     ATECA_FUEL_LEVEL_INPUT_V1: 9
   response: 7E8056214B40384
 - expected_values:
+    ATECA_FUEL_LEVEL_INPUT_V1: 41
+  response: 7E8056214B41004
+- expected_values:
+    ATECA_FUEL_LEVEL_INPUT_V1: 44
+  response: 7E8056214B41130
+- expected_values:
     ATECA_FUEL_LEVEL_INPUT_V1: 46
   response: 7E8056214B411F8

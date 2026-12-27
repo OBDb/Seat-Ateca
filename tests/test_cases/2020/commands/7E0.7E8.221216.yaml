@@ -1,29 +1,14 @@
 command_id: 7E0.7E8.221216
 test_cases:
 - expected_values:
-    ATECA_REL_LOAD: 19.10385
-  response: 7E805621216032F
+    ATECA_REL_LOAD: 14.69707
+  response: '7E8056212160273'
 - expected_values:
-    ATECA_REL_LOAD: 19.43202
-  response: 7E805621216033D
+    ATECA_REL_LOAD: 35.98087
+  response: 7E80562121605FF
 - expected_values:
-    ATECA_REL_LOAD: 19.57266
-  response: '7E8056212160343'
+    ATECA_REL_LOAD: 174.02085
+  response: 7E8056212161D00
 - expected_values:
-    ATECA_REL_LOAD: 19.5961
-  response: '7E8056212160344'
-- expected_values:
-    ATECA_REL_LOAD: 19.61954
-  response: '7E8056212160345'
-- expected_values:
-    ATECA_REL_LOAD: 29.88639
-  response: 7E80562121604FB
-- expected_values:
-    ATECA_REL_LOAD: 31.71474
-  response: '7E8056212160549'
-- expected_values:
-    ATECA_REL_LOAD: 36.1684
-  response: '7E8056212160607'
-- expected_values:
-    ATECA_REL_LOAD: 36.94193
-  response: '7E8056212160628'
+    ATECA_REL_LOAD: 174.67718
+  response: 7E8056212161D1C

@@ -4,8 +4,11 @@ test_cases:
     ATECA_SEG_AD_MMV_ER_H_2: 4.30634
   response: 7E80562113A468E
 - expected_values:
-    ATECA_SEG_AD_MMV_ER_H_2: 4.38812
-  response: 7E80562113A47E5
+    ATECA_SEG_AD_MMV_ER_H_2: 4.39431
+  response: 7E80562113A47FF
 - expected_values:
-    ATECA_SEG_AD_MMV_ER_H_2: 4.39098
-  response: 7E80562113A47F1
+    ATECA_SEG_AD_MMV_ER_H_2: 4.40647
+  response: 7E80562113A4832
+- expected_values:
+    ATECA_SEG_AD_MMV_ER_H_2: 4.40814
+  response: 7E80562113A4839

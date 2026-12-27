@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.22171A
 test_cases:
 - expected_values:
-    ATECA_BASIC_CORR_FACTOR_1: 1.00636
-  response: 7E80562171A2035
+    ATECA_BASIC_CORR_FACTOR_1: 1.00587
+  response: 7E80562171A2031
 - expected_values:
-    ATECA_BASIC_CORR_FACTOR_1: 1.00673
-  response: 7E80562171A2038
+    ATECA_BASIC_CORR_FACTOR_1: 1.00721
+  response: 7E80562171A203C
 - expected_values:
     ATECA_BASIC_CORR_FACTOR_1: 1.01185
   response: 7E80562171A2062

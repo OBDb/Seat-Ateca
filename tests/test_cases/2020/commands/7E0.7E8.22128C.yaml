@@ -1,29 +1,14 @@
 command_id: 7E0.7E8.22128C
 test_cases:
 - expected_values:
-    ATECA_AVG_INJ_TIME: 0.2368
-  response: 7E80762128C00000250
-- expected_values:
-    ATECA_AVG_INJ_TIME: 0.2388
-  response: 7E80762128C00000255
-- expected_values:
-    ATECA_AVG_INJ_TIME: 0.2404
-  response: 7E80762128C00000259
-- expected_values:
-    ATECA_AVG_INJ_TIME: 0.242
-  response: 7E80762128C0000025D
-- expected_values:
-    ATECA_AVG_INJ_TIME: 0.2496
-  response: 7E80762128C00000270
-- expected_values:
-    ATECA_AVG_INJ_TIME: 0.3492
-  response: 7E80762128C00000369
-- expected_values:
-    ATECA_AVG_INJ_TIME: 0.3548
-  response: 7E80762128C00000377
-- expected_values:
-    ATECA_AVG_INJ_TIME: 0.382
-  response: 7E80762128C000003BB
+    ATECA_AVG_INJ_TIME: 0.0984
+  response: 7E80762128C000000F6
 - expected_values:
     ATECA_AVG_INJ_TIME: 0.408
   response: 7E80762128C000003FC
+- expected_values:
+    ATECA_AVG_INJ_TIME: 0.41
+  response: 7E80762128C00000401
+- expected_values:
+    ATECA_AVG_INJ_TIME: 1.6412
+  response: 7E80762128C00001007

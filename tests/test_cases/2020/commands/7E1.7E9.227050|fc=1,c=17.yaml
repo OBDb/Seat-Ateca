@@ -4,6 +4,9 @@ test_cases:
     ATECA_SELECTED_GEAR: 13
   response: 7E9046270500F
 - expected_values:
+    ATECA_SELECTED_GEAR: 106
+  response: 7E9046270506C
+- expected_values:
     ATECA_SELECTED_GEAR: 109
   response: 7E9046270506F
 - expected_values:

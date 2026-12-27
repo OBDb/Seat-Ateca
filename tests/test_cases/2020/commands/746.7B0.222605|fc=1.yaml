@@ -1,23 +1,8 @@
 command_id: 746.7B0.222605|fc=1
 test_cases:
 - expected_values:
-    ATECA_CLIMATE_REFRIG_P: 6.6
-  response: 7B00462260521
-- expected_values:
-    ATECA_CLIMATE_REFRIG_P: 6.8
-  response: 7B00462260522
-- expected_values:
-    ATECA_CLIMATE_REFRIG_P: 7.4
-  response: 7B00462260525
-- expected_values:
-    ATECA_CLIMATE_REFRIG_P: 8.4
-  response: 7B0046226052A
-- expected_values:
-    ATECA_CLIMATE_REFRIG_P: 8.6
-  response: 7B0046226052B
-- expected_values:
-    ATECA_CLIMATE_REFRIG_P: 9.2
-  response: 7B0046226052E
+    ATECA_CLIMATE_REFRIG_P: 0
+  response: 7B00462260500
 - expected_values:
     ATECA_CLIMATE_REFRIG_P: 9.8
   response: 7B00462260531

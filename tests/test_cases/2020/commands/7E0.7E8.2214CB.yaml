@@ -4,8 +4,5 @@ test_cases:
     ATECA_GEAR_V2: 0
   response: 7E8046214CB00
 - expected_values:
-    ATECA_GEAR_V2: 2
-  response: 7E8046214CB02
-- expected_values:
-    ATECA_GEAR_V2: 3
-  response: 7E8046214CB03
+    ATECA_GEAR_V2: 8
+  response: 7E8046214CB08

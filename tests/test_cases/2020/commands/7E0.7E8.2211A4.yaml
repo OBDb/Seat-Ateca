@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.2211A4
 test_cases:
 - expected_values:
-    ATECA_FUEL_PMP_CMD_DUTY: 39.82837
-  response: 7E8056211A465F6
+    ATECA_FUEL_PMP_CMD_DUTY: 38.3971
+  response: 7E8056211A4624C
+- expected_values:
+    ATECA_FUEL_PMP_CMD_DUTY: 39.84668
+  response: 7E8056211A46602
 - expected_values:
     ATECA_FUEL_PMP_CMD_DUTY: 41.7937
   response: 7E8056211A46AFE
 - expected_values:
-    ATECA_FUEL_PMP_CMD_DUTY: 46.88859
-  response: 7E8056211A47809
+    ATECA_FUEL_PMP_CMD_DUTY: 51.87515
+  response: 7E8056211A484CD

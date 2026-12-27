@@ -1,29 +1,14 @@
 command_id: 7E0.7E8.2211AC
 test_cases:
 - expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 7.4
-  response: 7E8056211AC004A
+    ATECA_MAF_THROUGH_THROTTLE: 6.9
+  response: 7E8056211AC0045
 - expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 7.5
-  response: 7E8056211AC004B
+    ATECA_MAF_THROUGH_THROTTLE: 76.4
+  response: 7E8056211AC02FC
 - expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 7.6
-  response: 7E8056211AC004C
+    ATECA_MAF_THROUGH_THROTTLE: 282.1
+  response: 7E8056211AC0B05
 - expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 7.7
-  response: 7E8056211AC004D
-- expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 7.8
-  response: 7E8056211AC004E
-- expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 10.9
-  response: 7E8056211AC006D
-- expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 12.7
-  response: 7E8056211AC007F
-- expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 12.8
-  response: 7E8056211AC0080
-- expected_values:
-    ATECA_MAF_THROUGH_THROTTLE: 15.4
-  response: 7E8056211AC009A
+    ATECA_MAF_THROUGH_THROTTLE: 335.3
+  response: 7E8056211AC0D19

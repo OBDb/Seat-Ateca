@@ -9,20 +9,11 @@ test_cases:
     ATECA_VPWR: 14.12
   response: '7E8 05 62 F4 42 37 28 '
 - expected_values:
-    ATECA_VPWR: 14.04
-  response: 7E80562F44236D8
+    ATECA_VPWR: 14.02
+  response: 7E80562F44236C4
 - expected_values:
-    ATECA_VPWR: 14.1
-  response: 7E80562F4423714
+    ATECA_VPWR: 14.06
+  response: 7E80562F44236EC
 - expected_values:
-    ATECA_VPWR: 14.12
-  response: 7E80562F4423728
-- expected_values:
-    ATECA_VPWR: 14.14
-  response: 7E80562F442373C
-- expected_values:
-    ATECA_VPWR: 14.16
-  response: 7E80562F4423750
-- expected_values:
-    ATECA_VPWR: 14.18
-  response: 7E80562F4423764
+    ATECA_VPWR: 14.08
+  response: 7E80562F4423700

@@ -4,11 +4,5 @@ test_cases:
     ATECA_FLI_INPUT: 18.43137
   response: 7E80462F42F2F
 - expected_values:
-    ATECA_FLI_INPUT: 18.82353
-  response: 7E80462F42F30
-- expected_values:
-    ATECA_FLI_INPUT: 91.37255
-  response: 7E80462F42FE9
-- expected_values:
     ATECA_FLI_INPUT: 91.76471
   response: 7E80462F42FEA

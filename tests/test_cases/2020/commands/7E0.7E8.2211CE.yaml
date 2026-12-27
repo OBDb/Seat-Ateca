@@ -1,29 +1,14 @@
 command_id: 7E0.7E8.2211CE
 test_cases:
 - expected_values:
-    ATECA_LOW_FUEL_P_CMD: 261.5
-  response: 7E8056211CE0A37
+    ATECA_LOW_FUEL_P_CMD: 200
+  response: 7E8056211CE07D0
 - expected_values:
-    ATECA_LOW_FUEL_P_CMD: 276.9
-  response: 7E8056211CE0AD1
+    ATECA_LOW_FUEL_P_CMD: 203.5
+  response: 7E8056211CE07F3
 - expected_values:
-    ATECA_LOW_FUEL_P_CMD: 280
-  response: 7E8056211CE0AF0
-- expected_values:
-    ATECA_LOW_FUEL_P_CMD: 340
-  response: 7E8056211CE0D48
-- expected_values:
-    ATECA_LOW_FUEL_P_CMD: 342.3
-  response: 7E8056211CE0D5F
-- expected_values:
-    ATECA_LOW_FUEL_P_CMD: 363
-  response: 7E8056211CE0E2E
-- expected_values:
-    ATECA_LOW_FUEL_P_CMD: 372.5
-  response: 7E8056211CE0E8D
-- expected_values:
-    ATECA_LOW_FUEL_P_CMD: 377.4
-  response: 7E8056211CE0EBE
+    ATECA_LOW_FUEL_P_CMD: 205
+  response: 7E8056211CE0802
 - expected_values:
     ATECA_LOW_FUEL_P_CMD: 397.5
   response: 7E8056211CE0F87

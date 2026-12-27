@@ -4,14 +4,5 @@ test_cases:
     ATECA_CAM_ADPT_EXH_BANK_1: 0
   response: '7E8056211280000'
 - expected_values:
-    ATECA_CAM_ADPT_EXH_BANK_1: 0.88
-  response: 7E805621128002C
-- expected_values:
-    ATECA_CAM_ADPT_EXH_BANK_1: 1
-  response: '7E8056211280032'
-- expected_values:
-    ATECA_CAM_ADPT_EXH_BANK_1: 1.04
-  response: '7E8056211280034'
-- expected_values:
-    ATECA_CAM_ADPT_EXH_BANK_1: 1.12
-  response: '7E8056211280038'
+    ATECA_CAM_ADPT_EXH_BANK_1: 1.14
+  response: '7E8056211280039'

@@ -4,5 +4,8 @@ test_cases:
     ATECA_OIL_LEVEL_STATIC: 73.264
   response: 7E8056215A4478C
 - expected_values:
+    ATECA_OIL_LEVEL_STATIC: 74.012
+  response: 7E8056215A44847
+- expected_values:
     ATECA_OIL_LEVEL_STATIC: 75.28
   response: 7E8056215A44984

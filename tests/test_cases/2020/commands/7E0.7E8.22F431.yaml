@@ -4,5 +4,8 @@ test_cases:
     ATECA_CLR_DIST: 118
   response: 7E80562F4310076
 - expected_values:
+    ATECA_CLR_DIST: 161
+  response: 7E80562F43100A1
+- expected_values:
     ATECA_CLR_DIST: 1409
   response: 7E80562F4310581

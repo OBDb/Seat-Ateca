@@ -1,14 +1,17 @@
 command_id: 7E0.7E8.221139
 test_cases:
 - expected_values:
-    ATECA_MEAN_INJ_QUANTITY: 158.28
-  response: 7E8056211393DD4
+    ATECA_MEAN_INJ_QUANTITY: 144.58
+  response: 7E805621139387A
 - expected_values:
-    ATECA_MEAN_INJ_QUANTITY: 158.59
-  response: 7E8056211393DF3
+    ATECA_MEAN_INJ_QUANTITY: 146.59
+  response: '7E8056211393943'
 - expected_values:
-    ATECA_MEAN_INJ_QUANTITY: 159.88
-  response: 7E8056211393E74
+    ATECA_MEAN_INJ_QUANTITY: 163.83
+  response: 7E8056211393FFF
 - expected_values:
-    ATECA_MEAN_INJ_QUANTITY: 179.27
-  response: '7E8056211394607'
+    ATECA_MEAN_INJ_QUANTITY: 163.84
+  response: '7E8056211394000'
+- expected_values:
+    ATECA_MEAN_INJ_QUANTITY: 204.47
+  response: 7E8056211394FDF

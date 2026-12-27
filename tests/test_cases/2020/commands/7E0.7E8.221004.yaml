@@ -12,8 +12,8 @@ test_cases:
     ATECA_AAT_V2: 0
   response: '7E8056210040000'
 - expected_values:
-    ATECA_AAT_V2: 3.46875
-  response: 7E80562100401BC
+    ATECA_AAT_V2: -1.59375
+  response: 7E805621004FF34
 - expected_values:
-    ATECA_AAT_V2: -1.88281
-  response: 7E805621004FF0F
+    ATECA_AAT_V2: -0.10938
+  response: 7E805621004FFF2

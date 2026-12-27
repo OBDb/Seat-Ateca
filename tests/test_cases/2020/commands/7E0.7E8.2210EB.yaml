@@ -4,8 +4,11 @@ test_cases:
     ATECA_CRANK_ROT_ANG: 0
   response: 7E8056210EB0000
 - expected_values:
-    ATECA_CRANK_ROT_ANG: 32
-  response: 7E8056210EB0140
+    ATECA_CRANK_ROT_ANG: 14.1
+  response: 7E8056210EB008D
 - expected_values:
-    ATECA_CRANK_ROT_ANG: 36.3
-  response: 7E8056210EB016B
+    ATECA_CRANK_ROT_ANG: 51
+  response: 7E8056210EB01FE
+- expected_values:
+    ATECA_CRANK_ROT_ANG: 79.1
+  response: 7E8056210EB0317

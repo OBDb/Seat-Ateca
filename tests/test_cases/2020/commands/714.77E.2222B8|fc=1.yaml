@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     ATECA_ODO_MILEAGE_HR: 104402.398
   response: 77E076222B806390DDE
+- expected_values:
+    ATECA_ODO_MILEAGE_HR: 104404.802
+  response: 77E076222B806391742
+- expected_values:
+    ATECA_ODO_MILEAGE_HR: 104418.19
+  response: 77E076222B806394B8E
+- expected_values:
+    ATECA_ODO_MILEAGE_HR: 104439.838
+  response: 77E076222B80639A01E
+- expected_values:
+    ATECA_ODO_MILEAGE_HR: 104444.965
+  response: 77E076222B80639B425

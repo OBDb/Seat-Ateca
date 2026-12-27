@@ -4,26 +4,5 @@ test_cases:
     ATECA_AAT_746: 15.5
   response: 7B0046226091F
 - expected_values:
-    ATECA_AAT_746: 16
-  response: 7B00462260920
-- expected_values:
-    ATECA_AAT_746: 21.5
-  response: 7B0046226092B
-- expected_values:
-    ATECA_AAT_746: 22.5
-  response: 7B0046226092D
-- expected_values:
-    ATECA_AAT_746: 24
-  response: 7B00462260930
-- expected_values:
-    ATECA_AAT_746: 24.5
-  response: 7B00462260931
-- expected_values:
-    ATECA_AAT_746: 25
-  response: 7B00462260932
-- expected_values:
-    ATECA_AAT_746: 25.5
-  response: 7B00462260933
-- expected_values:
     ATECA_AAT_746: 27
   response: 7B00462260936

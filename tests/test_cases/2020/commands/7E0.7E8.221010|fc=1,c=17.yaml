@@ -4,20 +4,11 @@ test_cases:
     ATECA_ENGINE_TORQUE: 0
   response: '7E8056210100000'
 - expected_values:
-    ATECA_ENGINE_TORQUE: 20.5
-  response: 7E80562101000CD
-- expected_values:
     ATECA_ENGINE_TORQUE: 21.3
   response: 7E80562101000D5
-- expected_values:
-    ATECA_ENGINE_TORQUE: 22.5
-  response: 7E80562101000E1
 - expected_values:
     ATECA_ENGINE_TORQUE: 22.9
   response: 7E80562101000E5
 - expected_values:
-    ATECA_ENGINE_TORQUE: 26
-  response: '7E8056210100104'
-- expected_values:
-    ATECA_ENGINE_TORQUE: 67.7
-  response: 7E80562101002A5
+    ATECA_ENGINE_TORQUE: 261.5
+  response: 7E8056210100A37
