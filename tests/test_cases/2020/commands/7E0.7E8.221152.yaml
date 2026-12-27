@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATECA_MISFIRES__CYL__2: 973
   response: 7E80562115203CD
+- expected_values:
+    ATECA_MISFIRES__CYL__2: 974
+  response: 7E80562115203CE

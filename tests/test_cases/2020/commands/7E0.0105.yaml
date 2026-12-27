@@ -12,5 +12,5 @@ test_cases:
     7E80341057F
     7E90341057F
 - expected_values:
-    ECT: 101
-  response: 7E80341058D
+    ECT: 102
+  response: 7E80341058E

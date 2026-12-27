@@ -4,6 +4,12 @@ test_cases:
     ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.496
   response: 7E80562136E0A02
 - expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.744
+  response: 7E80562136E0A21
+- expected_values:
+    ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.768
+  response: 7E80562136E0A24
+- expected_values:
     ATECA_CAM_ADJ_INT_BANK_1_ACT: 20.792
   response: 7E80562136E0A27
 - expected_values:

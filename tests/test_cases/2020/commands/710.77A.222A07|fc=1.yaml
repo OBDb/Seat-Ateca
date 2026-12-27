@@ -1,32 +1,14 @@
 command_id: 710.77A.222A07|fc=1
 test_cases:
 - expected_values:
-    ATECA_BAT_V_2A07: 12.91
-  response: 77A05622A0722CE
+    ATECA_BAT_V_2A07: 12.76
+  response: 77A05622A072238
 - expected_values:
     ATECA_BAT_V_2A07: 12.96
   response: 77A05622A072300
 - expected_values:
-    ATECA_BAT_V_2A07: 13.05
-  response: 77A05622A07235A
+    ATECA_BAT_V_2A07: 14.2
+  response: 77A05622A0727D8
 - expected_values:
     ATECA_BAT_V_2A07: 14.28
   response: 77A05622A072828
-- expected_values:
-    ATECA_BAT_V_2A07: 14.3
-  response: 77A05622A07283C
-- expected_values:
-    ATECA_BAT_V_2A07: 14.31
-  response: 77A05622A072846
-- expected_values:
-    ATECA_BAT_V_2A07: 14.32
-  response: 77A05622A072850
-- expected_values:
-    ATECA_BAT_V_2A07: 14.33
-  response: 77A05622A07285A
-- expected_values:
-    ATECA_BAT_V_2A07: 14.34
-  response: 77A05622A072864
-- expected_values:
-    ATECA_BAT_V_2A07: 14.35
-  response: 77A05622A07286E

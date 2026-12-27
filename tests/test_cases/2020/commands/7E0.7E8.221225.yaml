@@ -4,5 +4,8 @@ test_cases:
     ATECA_TQ_LOSS_ADPT_IDLE: 3.7
   response: '7E8056212250025'
 - expected_values:
+    ATECA_TQ_LOSS_ADPT_IDLE: -20
+  response: 7E805621225FF38
+- expected_values:
     ATECA_TQ_LOSS_ADPT_IDLE: -2.3
   response: 7E805621225FFE9

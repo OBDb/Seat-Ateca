@@ -4,5 +4,8 @@ test_cases:
     ATECA_ENGINE_RPM_AT_IDLE_REQUIRED: 750
   response: 7E80562116105DC
 - expected_values:
+    ATECA_ENGINE_RPM_AT_IDLE_REQUIRED: 800
+  response: '7E8056211610640'
+- expected_values:
     ATECA_ENGINE_RPM_AT_IDLE_REQUIRED: 836
   response: '7E8056211610688'

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATECA_MISFIRES_C3_ECM: 734
   response: 7E80562115002DE
+- expected_values:
+    ATECA_MISFIRES_C3_ECM: 736
+  response: 7E80562115002E0

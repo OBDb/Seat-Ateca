@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATECA_CLIMATE_RAD_FAN_ACT_DUTY: 10
   response: 7B00462260619
+- expected_values:
+    ATECA_CLIMATE_RAD_FAN_ACT_DUTY: 20
+  response: 7B00462260632

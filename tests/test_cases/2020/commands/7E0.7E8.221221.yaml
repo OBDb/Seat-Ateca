@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ATECA_PQ35_ACCEL_PED_1: -3.8
   response: 7E805621221FFED
+- expected_values:
+    ATECA_PQ35_ACCEL_PED_1: -2
+  response: 7E805621221FFF6

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_TQ_TRANSMITTING: 8.8
   response: '7E9056221050058'
+- expected_values:
+    ATECA_TQ_TRANSMITTING: 8.9
+  response: '7E9056221050059'

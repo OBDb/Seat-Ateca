@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221224
 test_cases:
 - expected_values:
+    ATECA_TQ_LOSS_ADPT_GEAR: -5.9
+  response: 7E805621224FFC5
+- expected_values:
     ATECA_TQ_LOSS_ADPT_GEAR: -0.4
   response: 7E805621224FFFC

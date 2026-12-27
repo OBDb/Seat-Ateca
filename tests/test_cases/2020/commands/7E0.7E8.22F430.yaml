@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.22F430
 test_cases:
 - expected_values:
+    ATECA_WARM_UPS: 3
+  response: 7E80462F43003
+- expected_values:
     ATECA_WARM_UPS: 50
   response: 7E80462F43032

@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     ATECA_PQ35_TRANS_IN_SPD: 3095
   response: 7E8056211F1182E
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 3302.5
+  response: 7E8056211F119CD
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 3726.5
+  response: 7E8056211F11D1D
+- expected_values:
+    ATECA_PQ35_TRANS_IN_SPD: 3914
+  response: 7E8056211F11E94

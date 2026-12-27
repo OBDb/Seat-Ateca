@@ -7,8 +7,14 @@ test_cases:
     ATECA_MQB_SWA: -21.065
   response: 77C06621812FF5701
 - expected_values:
+    ATECA_MQB_SWA: -16.065
+  response: 77C06621812FF7F01
+- expected_values:
     ATECA_MQB_SWA: -6.565
   response: 77C06621812FFCB01
+- expected_values:
+    ATECA_MQB_SWA: -5.065
+  response: 77C06621812FFD701
 - expected_values:
     ATECA_MQB_SWA: -3.94
   response: 77C06621812FFE001

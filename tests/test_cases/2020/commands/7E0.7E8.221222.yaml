@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATECA_TQ_LOSS_ADPT_AC_COMP: -2.2
   response: 7E805621222FFEA
+- expected_values:
+    ATECA_TQ_LOSS_ADPT_AC_COMP: -1
+  response: 7E805621222FFF6

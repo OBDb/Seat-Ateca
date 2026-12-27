@@ -1,6 +1,12 @@
 command_id: 746.7B0.222609|fc=1
 test_cases:
 - expected_values:
+    ATECA_AAT_746: 15.5
+  response: 7B0046226091F
+- expected_values:
+    ATECA_AAT_746: 16
+  response: 7B00462260920
+- expected_values:
     ATECA_AAT_746: 21.5
   response: 7B0046226092B
 - expected_values:

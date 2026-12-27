@@ -4,11 +4,20 @@ test_cases:
     ATECA_NUM_INJECTIONS: 20607
   response: 7E80562430E507F
 - expected_values:
+    ATECA_NUM_INJECTIONS: 22741
+  response: 7E80562430E58D5
+- expected_values:
     ATECA_NUM_INJECTIONS: 22949
   response: 7E80562430E59A5
 - expected_values:
     ATECA_NUM_INJECTIONS: 24376
   response: 7E80562430E5F38
+- expected_values:
+    ATECA_NUM_INJECTIONS: 24997
+  response: 7E80562430E61A5
+- expected_values:
+    ATECA_NUM_INJECTIONS: 26083
+  response: 7E80562430E65E3
 - expected_values:
     ATECA_NUM_INJECTIONS: 27223
   response: 7E80562430E6A57

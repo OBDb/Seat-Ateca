@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     ATECA_BASIC_CORR_FACTOR_2: 0.98756
   response: 7E80562171D1F9B
+- expected_values:
+    ATECA_BASIC_CORR_FACTOR_2: 0.99025
+  response: 7E80562171D1FB1
+- expected_values:
+    ATECA_BASIC_CORR_FACTOR_2: 0.99135
+  response: 7E80562171D1FBA

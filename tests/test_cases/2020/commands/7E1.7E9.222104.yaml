@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     ATECA_ATF_T: -122
   response: '7E90462210486'
+- expected_values:
+    ATECA_ATF_T: -120
+  response: '7E90462210488'
+- expected_values:
+    ATECA_ATF_T: -118
+  response: 7E9046221048A

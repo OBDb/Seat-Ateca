@@ -1,23 +1,11 @@
 command_id: 7E0.7E8.2210EB
 test_cases:
 - expected_values:
-    ATECA_CRANK_ROT_ANG: 28.1
-  response: 7E8056210EB0119
-- expected_values:
-    ATECA_CRANK_ROT_ANG: 29.9
-  response: 7E8056210EB012B
-- expected_values:
-    ATECA_CRANK_ROT_ANG: 30.2
-  response: 7E8056210EB012E
-- expected_values:
-    ATECA_CRANK_ROT_ANG: 30.6
-  response: 7E8056210EB0132
+    ATECA_CRANK_ROT_ANG: 0
+  response: 7E8056210EB0000
 - expected_values:
     ATECA_CRANK_ROT_ANG: 32
   response: 7E8056210EB0140
 - expected_values:
-    ATECA_CRANK_ROT_ANG: 32.3
-  response: 7E8056210EB0143
-- expected_values:
-    ATECA_CRANK_ROT_ANG: 34.8
-  response: 7E8056210EB015C
+    ATECA_CRANK_ROT_ANG: 36.3
+  response: 7E8056210EB016B

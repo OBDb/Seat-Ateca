@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     ATECA_ODO_HD: 104221.201
   response: 7E80762116006364A11
+- expected_values:
+    ATECA_ODO_HD: 104337.051
+  response: 7E80762116006380E9B
+- expected_values:
+    ATECA_ODO_HD: 104337.192
+  response: 7E80762116006380F28

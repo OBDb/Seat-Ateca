@@ -16,5 +16,14 @@ test_cases:
     ATECA_AVG_INJ_TIME: 0.2496
   response: 7E80762128C00000270
 - expected_values:
+    ATECA_AVG_INJ_TIME: 0.3492
+  response: 7E80762128C00000369
+- expected_values:
     ATECA_AVG_INJ_TIME: 0.3548
   response: 7E80762128C00000377
+- expected_values:
+    ATECA_AVG_INJ_TIME: 0.382
+  response: 7E80762128C000003BB
+- expected_values:
+    ATECA_AVG_INJ_TIME: 0.408
+  response: 7E80762128C000003FC

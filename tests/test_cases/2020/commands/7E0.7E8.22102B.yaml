@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     ATECA_ACCEL_PEDAL_SENS_2_V: 364.8
   response: 7E80562102B0720
+- expected_values:
+    ATECA_ACCEL_PEDAL_SENS_2_V: 424.8
+  response: 7E80562102B084C
+- expected_values:
+    ATECA_ACCEL_PEDAL_SENS_2_V: 496.8
+  response: 7E80562102B09B4

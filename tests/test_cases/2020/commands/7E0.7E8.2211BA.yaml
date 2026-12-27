@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     ATECA_OIL_LVL: 7.1492
   response: 7E8056211BA45D1
+- expected_values:
+    ATECA_OIL_LVL: 7.1504
+  response: 7E8056211BA45D4
+- expected_values:
+    ATECA_OIL_LVL: 7.4012
+  response: 7E8056211BA4847

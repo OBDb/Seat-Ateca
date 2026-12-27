@@ -20,3 +20,13 @@ test_cases:
   response: |-
     77D100C621810010000
     77D21FD600000029AAA
+- expected_values:
+    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C6218100105D2
+    77D21FD9800000240AA
+- expected_values:
+    ATECA_HYD_BRAKE_BOOST_ACTIVE: 0
+  response: |-
+    77D100C621810010758
+    77D21FD91000001F8AA

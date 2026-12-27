@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.221371
 test_cases:
 - expected_values:
+    ATECA_CAM_ADJ_EXH_BANK_1_SPEC: -25.944
+  response: 7E805621371F355
+- expected_values:
+    ATECA_CAM_ADJ_EXH_BANK_1_SPEC: -25.832
+  response: 7E805621371F363
+- expected_values:
     ATECA_CAM_ADJ_EXH_BANK_1_SPEC: -25.6
   response: 7E805621371F380

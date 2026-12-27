@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     ATECA_BOOST_P_ACT: 99.77344
   response: 7E8056211F031E3
+- expected_values:
+    ATECA_BOOST_P_ACT: 100.78906
+  response: 7E8056211F03265
+- expected_values:
+    ATECA_BOOST_P_ACT: 101.73438
+  response: 7E8056211F032DE

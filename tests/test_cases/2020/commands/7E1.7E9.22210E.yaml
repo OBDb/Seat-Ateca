@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ATECA_DRIVING_POS: 0
   response: 7E90462210E00
+- expected_values:
+    ATECA_DRIVING_POS: 6
+  response: 7E90462210E06

@@ -13,5 +13,8 @@ test_cases:
     ATECA_TORQUE_LIMITATION: 128
   response: 7E90562203F0080
 - expected_values:
+    ATECA_TORQUE_LIMITATION: 140
+  response: 7E90562203F008C
+- expected_values:
     ATECA_TORQUE_LIMITATION: 1022
   response: 7E90562203F03FE
