@@ -10,6 +10,9 @@ test_cases:
     ATECA_BARO: 97
   response: 7E80462F43361
 - expected_values:
+    ATECA_BARO: 98
+  response: 7E80462F43362
+- expected_values:
     ATECA_BARO: 99
   response: 7E80462F43363
 - expected_values:

@@ -4,8 +4,8 @@ test_cases:
     ATECA_PQ35_OIL_T_2: null
   response: 7E8056211BE0000
 - expected_values:
-    ATECA_PQ35_OIL_T_2: 6
-  response: 7E8056211BE0AE7
+    ATECA_PQ35_OIL_T_2: 3.6
+  response: 7E8056211BE0ACF
 - expected_values:
     ATECA_PQ35_OIL_T_2: 59.6
   response: 7E8056211BE0CFF
