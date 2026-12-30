@@ -4,8 +4,8 @@ test_cases:
     ATECA_PQ35_FUEL_FLOW: 0
   response: 7E80562111A0000
 - expected_values:
-    ATECA_PQ35_FUEL_FLOW: 2.54
-  response: 7E80562111A00FE
+    ATECA_PQ35_FUEL_FLOW: 12.79
+  response: 7E80562111A04FF
 - expected_values:
     ATECA_PQ35_FUEL_FLOW: 18.67
   response: 7E80562111A074B
